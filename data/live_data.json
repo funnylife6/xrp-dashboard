@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-04T13:51:10",
+  "generated_at": "2026-12-04T21:45:45",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.82872,
-    "price_krw": 1090.46,
-    "price_change_24h": -4.34174,
-    "price_change_7d": -14.78641,
-    "price_change_30d": -35.09711,
-    "market_cap_usd": 52637501675,
+    "price_usd": 0.772781,
+    "price_krw": 1017.71,
+    "price_change_24h": -11.04205,
+    "price_change_7d": -18.53322,
+    "price_change_30d": -40.70792,
+    "market_cap_usd": 49074503747,
     "market_cap_rank": 6,
-    "volume_24h": 3867870792,
+    "volume_24h": 3256408018,
     "circulating_supply": 63516606953.0,
     "total_supply": 99985583260.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 63.73,
-    "sentiment_votes_down": 36.27,
+    "sentiment_votes_up": 60.19,
+    "sentiment_votes_down": 39.81,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 36.57,
-    "recent_tps": 36.57,
-    "recent_tx_count": 2999,
+    "tps_24h_avg": 67.33,
+    "recent_tps": 67.33,
+    "recent_tx_count": 6060,
     "recent_ledger_count": 24,
-    "recent_window_sec": 82,
-    "ledger_seq": 108760373,
+    "recent_window_sec": 90,
+    "ledger_seq": 108767657,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-04 13:51:00 KST",
+    "updated_at": "2026-12-04 21:45:35 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -48,31 +48,17 @@
   },
   "etf_news": [
     {
+      "title": "리플 양자 대응 1년 당겼지만…XRP 2년 최저로 추락",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xbGdYdEw3ZUcybFZoZmV1bERNb0JCT3hvazVOMEc3dGFJcEZna2VkbE9PYVZnTVAxSHRELUxYbFFveGVQTktPVHdR?oc=5",
+      "date": "Fri, 04 Dec 2026 13:52:14 GMT",
+      "source": "코인리더스",
+      "score": 0
+    },
+    {
       "title": "엑스알피 ETF, 7개월 만에 자금 유출 전환…리플 일본 금융시장 진출은 확대",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2X2g2RHUwVGJ1d0otYl9LcTc3QzFYUkJpcHpjUlZfWlZ5RGRwclRyZmdjT21GaTBLRTNMeXVNczc1Rl9oNFBTWmlTLUp0bWhYQm5nUkdRb1FiTkViWkZvblY2Z056Zw?oc=5",
       "date": "Thu, 03 Dec 2026 04:36:40 GMT",
       "source": "제민일보",
-      "score": 0
-    },
-    {
-      "title": "리플(XRP), 12월 징크스·차익 실현 폭탄 이중 악재...0.9달러 붕괴 공포 확산",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB2bjVqelpWOHFES1N6OWR3Z3VscWp2eFp4U3R5b0ZqMFVieG9kRjNPaU5HR3RhOVowTENjTXRzc0h6R0xrLTlWSC13?oc=5",
-      "date": "Wed, 02 Dec 2026 23:10:00 GMT",
-      "source": "코인리더스",
-      "score": 0
-    },
-    {
-      "title": "리플(XRP) 반등할 때마다 쏟아지는 매도 물량…1달러 탈환은 물 건너갔나",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lMWF3UGxZTGpOYTRFbkdhaXhzM2c2dVZpMHp0bUt0a3FWV2ttZDZLSXBDaTBfYWl0WV9FaXp6dEtNYXVVejA5U2VB?oc=5",
-      "date": "Wed, 02 Dec 2026 12:21:00 GMT",
-      "source": "코인리더스",
-      "score": 0
-    },
-    {
-      "title": "비트코인 6만 달러 지지 실패하면 추가 하락…이더리움·리플도 매도 압력 경계",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IUU1pd0pvalBSX1dDZUJvUHVaOE5kRVpYOUliNVhjZGNMamV0QThTMy1RekRIN1RSZTd3THluazA2bW5WWkdCZVd3?oc=5",
-      "date": "Wed, 02 Dec 2026 12:04:00 GMT",
-      "source": "코인리더스",
       "score": 0
     },
     {
@@ -88,14 +74,42 @@
       "date": "Tue, 01 Dec 2026 22:45:00 GMT",
       "source": "코인리더스",
       "score": 0
+    },
+    {
+      "title": "[가상자산]리플(XRP), 1.27달러 저점 찍고 반등…ETF 자금 유입과 매도 압력 주목",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uU25VN1lHS2p2OWRtZ1h0eW5MenMtamppMk1NQ3lYNEp1YTB3aXIxSng3aXdmanNlQ1JHS3hDUVZQcnVqSG9VZjJrNTdJVVpQc1RRSlZWci1OTXRDMFZtd3dwaw?oc=5",
+      "date": "Tue, 01 Dec 2026 22:43:05 GMT",
+      "source": "CBC뉴스",
+      "score": 0
+    },
+    {
+      "title": "리플(XRP), 1달러 탈환 시동…ETF 자금 이탈·매도 압력에도 반등할까",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xTzY2azZNeWxETHVHMHNWSGkzSHI3enhvbEc2ZlFhZTF5ZFQ5STFjOHVlNTExT0ZHWGpBWFE3QVgxbXFUT0xodDFQSm5yNVVNQm5OSW9VbTRRM2lDOFJHMG5rMl9oYTFV?oc=5",
+      "date": "Tue, 01 Dec 2026 13:00:12 GMT",
+      "source": "CBC뉴스",
+      "score": 0
     }
   ],
   "general_news": [
     {
-      "title": "AI발 비트코인 패닉셀에 리플XRP도 풍비박산",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE16bHBDTkNtQkxwYm5CV0pKU1F3ZUVDU3J0WERWLTRiVW0tRUtaNEF1NzBQYXJGREtSRFZMSTVxTlh4LUp0dEFZV1NSTUtiSnhFT0ljeVA4UVNFTVNCWXE4b3BrZVpVZ3dYVGE5ODM3ejQ1UQ?oc=5",
-      "date": "Fri, 04 Dec 2026 11:16:50 GMT",
-      "source": "톱스타뉴스",
+      "title": "리플 양자 대응 1년 당겼지만…XRP 2년 최저로 추락",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xbGdYdEw3ZUcybFZoZmV1bERNb0JCT3hvazVOMEc3dGFJcEZna2VkbE9PYVZnTVAxSHRELUxYbFFveGVQTktPVHdR?oc=5",
+      "date": "Fri, 04 Dec 2026 13:52:14 GMT",
+      "source": "코인리더스",
+      "score": 2
+    },
+    {
+      "title": "XRP '양자컴퓨터 쇼크'에 리플 초비상…갈링하우스 \"위협은 현실이다\"",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vWnoyazRvYl9vY2dsUU0tYk1meGlBWmxIX3F2WWxDdFk0ejNfalZ4c0hMci1TbXRHYmw1RGg4eEg5ODVCWmM1R01R?oc=5",
+      "date": "Fri, 04 Dec 2026 10:53:00 GMT",
+      "source": "코인리더스",
+      "score": 2
+    },
+    {
+      "title": "XRP '0.36달러 추락' 공포…리플의 양자내성 승부수에도 매도세 거세다",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FTzVUVGhsUWkyelNESDJKamFuQWlUTWNVQlRWeWtPczZxbFlBMHJfY3FHc01KVHJUa1QxYlhTYl9vcm0yanZqY1J3?oc=5",
+      "date": "Fri, 04 Dec 2026 10:45:00 GMT",
+      "source": "코인리더스",
       "score": 2
     },
     {
@@ -120,10 +134,17 @@
       "score": 2
     },
     {
-      "title": "[시세] 리플(XRP) 8% 급락…0.8780달러 되찾을까",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE91SUhRYmdnb0ZmblZxNFFOVG9KQjFlNWtpOTZONzFSYjNKWjZDb3o3cTI5NEVtZHJlTFhHVmQyUkRDeE1jNVotTnln?oc=5",
-      "date": "Fri, 04 Dec 2026 00:04:44 GMT",
+      "title": "비트코인(BTC) 5만 1,000달러 붕괴…리플(XRP)은 양자컴퓨터 공격에 더 안전할까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WWklEeWxGVkpRM3I1aVl0VTZnMVJhb1F1OWdwclZkZXJLSUE5ZjdIT01QenVRLTVCdTI0RzJubVA2bFh2YV9vOHRR?oc=5",
+      "date": "Thu, 03 Dec 2026 13:35:00 GMT",
       "source": "코인리더스",
+      "score": 2
+    },
+    {
+      "title": "리플, XRP 대출 서비스 출시 직전 ‘급제동’⋯보안 문제에 찬성표 30개→12개",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JZXBNYjVuS3E1Q1JDRzdsRnM3Y1Z6ejZqUWdRRG5vWElWQk9mSEdYM2FoeFBNbW5pZEI1bEpkZV9Dd0pWU0tLbTlYSDROQW1Sa2dsLVBmVnY?oc=5",
+      "date": "Thu, 03 Dec 2026 12:30:32 GMT",
+      "source": "블록미디어",
       "score": 2
     },
     {
@@ -138,28 +159,7 @@
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lckFOWmxjMFM1NWlKeGEwOXQ4WFlEUFZUaGtsZmdoNnRZMWY1LS0wekpYSlRYaHBwWjY0V19KQzJndmczbWVDTUx3?oc=5",
       "date": "Thu, 03 Dec 2026 01:50:00 GMT",
       "source": "코인리더스",
-      "score": 3
-    },
-    {
-      "title": "리플(XRP), 12월 징크스·차익 실현 폭탄 이중 악재...0.9달러 붕괴 공포 확산",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB2bjVqelpWOHFES1N6OWR3Z3VscWp2eFp4U3R5b0ZqMFVieG9kRjNPaU5HR3RhOVowTENjTXRzc0h6R0xrLTlWSC13?oc=5",
-      "date": "Wed, 02 Dec 2026 23:10:00 GMT",
-      "source": "코인리더스",
-      "score": 3
-    },
-    {
-      "title": "리플(XRP) 반등할 때마다 쏟아지는 매도 물량…1달러 탈환은 물 건너갔나",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lMWF3UGxZTGpOYTRFbkdhaXhzM2c2dVZpMHp0bUt0a3FWV2ttZDZLSXBDaTBfYWl0WV9FaXp6dEtNYXVVejA5U2VB?oc=5",
-      "date": "Wed, 02 Dec 2026 12:21:00 GMT",
-      "source": "코인리더스",
-      "score": 3
-    },
-    {
-      "title": "일본서 XRP(리플) 담보 대출 서비스 최초 출시",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EUnJWOEJIVXFJcmxyQ0RPUlNYaFdhdkVCeFZMZHNERW1nOFFONGFfTGV0Z3Z6MWFzdVBrVlAxaFlpRDJLZzAxTWNRTUx0UkMzcERNeF8yUmtHT2FDQXZLTklodHlrWjZEbTh2eVQtZTZHdw?oc=5",
-      "date": "Wed, 02 Dec 2026 00:15:00 GMT",
-      "source": "디지털애셋",
-      "score": 9
+      "score": 4
     }
   ]
 }
