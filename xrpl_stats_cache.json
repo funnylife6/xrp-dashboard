@@ -1,18 +1,18 @@
 {
   "tx_today": 0,
   "tx_7d_avg": 0,
-  "tps_24h_avg": 18.71,
-  "recent_tps": 18.71,
-  "recent_tx_count": 1684,
+  "tps_24h_avg": 18.9,
+  "recent_tps": 18.9,
+  "recent_tx_count": 1701,
   "recent_ledger_count": 24,
   "recent_window_sec": 90,
-  "ledger_seq": 108809406,
+  "ledger_seq": 108815002,
   "ledger_close_sec": 0.0,
   "load_factor": 1.0,
   "peers": 0,
-  "updated_at": "2026-12-06 18:48:04 KST",
+  "updated_at": "2026-12-07 00:49:07 KST",
   "status": "ok",
   "status_label": "최근 ledger 평균",
   "data_source": "xrpl_recent_ledgers",
-  "cached_at": "2026-12-06T18:48:12"
+  "cached_at": "2026-12-07T00:49:11"
 }
