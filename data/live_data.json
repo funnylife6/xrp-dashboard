@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-10T08:27:22",
+  "generated_at": "2026-12-11T01:48:09",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.805343,
-    "price_krw": 1063.72,
-    "price_change_24h": 1.18123,
-    "price_change_7d": -10.311,
-    "price_change_30d": -26.48111,
-    "market_cap_usd": 51318547060,
+    "price_usd": 0.781915,
+    "price_krw": 1042.49,
+    "price_change_24h": -2.51777,
+    "price_change_7d": -9.34362,
+    "price_change_30d": -25.61434,
+    "market_cap_usd": 49844418013,
     "market_cap_rank": 6,
-    "volume_24h": 1967609742,
+    "volume_24h": 1218129559,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 70.15,
-    "sentiment_votes_down": 29.85,
+    "sentiment_votes_up": 63.93,
+    "sentiment_votes_down": 36.07,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 28.18,
-    "recent_tps": 28.18,
-    "recent_tx_count": 2536,
+    "tps_24h_avg": 27.49,
+    "recent_tps": 27.49,
+    "recent_tx_count": 2474,
     "recent_ledger_count": 24,
     "recent_window_sec": 90,
-    "ledger_seq": 108889182,
+    "ledger_seq": 108905303,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-10 08:27:12 KST",
+    "updated_at": "2026-12-11 01:48:01 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -48,17 +48,24 @@
   },
   "etf_news": [
     {
-      "title": "[시세] 리플(XRP) 3.35% 반등…0.8450달러 넘을까",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4waVZwRm05aGpHNlR3TVYwS0ZfXzNDSUJoaGJyMEdBQmI1akE1Xzh0Yml2eUNYTkFJaXJPN2N4V1hQalEtVUhBN09R?oc=5",
-      "date": "Thu, 10 Dec 2026 06:03:14 GMT",
+      "title": "리플(XRP) ETF, 순자산 '반토막'...출시 후 최악 기록 눈앞",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYUU3S01pcU5NVXhTcDBWUWVBejJJLTlUUnJUNzg1YWhneHVtRVJPd0Jsc204NUozUjJyZEg5NXRGVm11T0pYbnJR?oc=5",
+      "date": "Thu, 10 Dec 2026 23:20:00 GMT",
       "source": "코인리더스",
       "score": 0
     },
     {
-      "title": "비트코인·리플 XRP 반등…美 금리 인상에 상승폭 축소",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IRFVJeGxqR2ZCeko3djZpalkyRHdYMFR5dzJnVDd3WXA0TUVSZHZtUlVTY0kxOXFfU3VFS3F1RXNCSHVDQUh2eS1xeFRjMC1WRmlhaUF2eWhmaXRHeS1GV0RuV0NCNHBKWFRhT2JSckRuZw?oc=5",
-      "date": "Wed, 09 Dec 2026 22:03:15 GMT",
-      "source": "톱스타뉴스",
+      "title": "XRP ETF, 12월 급락 후 역대 최악 월 기록 전망",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TQVpIVVVMUXlNTENldHZTZVRLamNtWkVkd3JYQlNjZFY3MDF3X09YZjRaYjJ3Q2pTNkdGeG1nN0hZNDFIQUI5NFhmNnY4TU44VWNJLXUwMHNyRS1qWTgybUlvTDNUeW9ZNHBOVVVHRmQ?oc=5",
+      "date": "Thu, 10 Dec 2026 21:00:21 GMT",
+      "source": "BeInCrypto",
+      "score": 0
+    },
+    {
+      "title": "[시세] 리플(XRP) 3.35% 반등…0.8450달러 넘을까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4waVZwRm05aGpHNlR3TVYwS0ZfXzNDSUJoaGJyMEdBQmI1akE1Xzh0Yml2eUNYTkFJaXJPN2N4V1hQalEtVUhBN09R?oc=5",
+      "date": "Thu, 10 Dec 2026 06:03:14 GMT",
+      "source": "코인리더스",
       "score": 0
     },
     {
@@ -81,20 +88,48 @@
       "date": "Tue, 08 Dec 2026 22:43:18 GMT",
       "source": "코인리더스",
       "score": 0
-    },
-    {
-      "title": "리플 가격 전망: XRP, 상승세 속 0.90달러 목표",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ2xRVWs1SDFMdG45YlVwU2FReW1FSW8zQzlleTd0aGNUYTNnb3lTTlliMFZZM3NKMmM5TG1TUTJUbDdmdjhkZ1Y1MF83TTFOclNIYlVQdjBLVlVRZl9faUJlNWs5bEd3bUZWMGtoNS1abDloYmM0ei1ubUlTWUJQdjh1dm8xdXdWek9pS1NBUE1ua3JxY2FDMzA3QkN2S1BvRjBuTkVncm5hUzI5SGUzY19vNGM?oc=5",
-      "date": "Mon, 07 Dec 2026 11:40:42 GMT",
-      "source": "www.tmgm.com",
-      "score": 0
     }
   ],
   "general_news": [
     {
+      "title": "[시세] 리플(XRP) 4.26% 밀려났다…0.774달러 지킬까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9OVElxc0FZdzJ3Rkd3N2VrZjJQbE5BVmo5U2xRWHA1NW13SlA5aURjN3dkbDBtdGRkRDNvR2FqODNrNnJDYU5PTC13?oc=5",
+      "date": "Fri, 11 Dec 2026 00:08:53 GMT",
+      "source": "코인리더스",
+      "score": 2
+    },
+    {
+      "title": "리플(XRP) ETF, 순자산 '반토막'...출시 후 최악 기록 눈앞",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jYUU3S01pcU5NVXhTcDBWUWVBejJJLTlUUnJUNzg1YWhneHVtRVJPd0Jsc204NUozUjJyZEg5NXRGVm11T0pYbnJR?oc=5",
+      "date": "Thu, 10 Dec 2026 23:20:00 GMT",
+      "source": "코인리더스",
+      "score": 3
+    },
+    {
+      "title": "리플(XRP) 1달러도 못 넘는데 30달러 간다고? 유명 트레이더의 초강세 전망에 갑론을박",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZMFRLODIzclNpWlNDUm9KVHNrQ1MxMTB6WjZfSEdTSHVJeHp5cFNiLWIxaU9rSWY2ZllrTmp5Mk5zcHl4Sk5UdGVn?oc=5",
+      "date": "Thu, 10 Dec 2026 22:45:00 GMT",
+      "source": "코인리더스",
+      "score": 2
+    },
+    {
+      "title": "리플(XRP) 0.80달러 다시 붕괴…바이낸스 레버리지 43% 급감, 추가 폭락 신호인가",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81YzVwT05kYUhlVnBIaWg1ME5yZnN4cHcteUZRdlhnN202QzlCYURlNnVPdTQ4MzJRUFlPVzYzRThBT2hnelFYVGxn?oc=5",
+      "date": "Thu, 10 Dec 2026 13:42:00 GMT",
+      "source": "코인리더스",
+      "score": 2
+    },
+    {
       "title": "[시세] 리플(XRP) 3.35% 반등…0.8450달러 넘을까",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4waVZwRm05aGpHNlR3TVYwS0ZfXzNDSUJoaGJyMEdBQmI1akE1Xzh0Yml2eUNYTkFJaXJPN2N4V1hQalEtVUhBN09R?oc=5",
       "date": "Thu, 10 Dec 2026 06:03:14 GMT",
+      "source": "코인리더스",
+      "score": 2
+    },
+    {
+      "title": "디파이라마 \"양자 대비 경쟁, 1등은 리플(XRP)\"",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wd1B5d25MLTUza3RfVFkyVlA1T25LcnlpRElVZktJelFna0dRNE5iaGx2NTIwNWVOZXhNc3VNa2xTU2lnUWoycXRn?oc=5",
+      "date": "Thu, 10 Dec 2026 04:45:00 GMT",
       "source": "코인리더스",
       "score": 2
     },
@@ -120,45 +155,10 @@
       "score": 2
     },
     {
-      "title": "리플(XRP) '최악의 역사' 다시 쓰나…2018년 폭락장보다 처참한 4분기 성적표",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Tc25WcjlWQjl1Vm5UX2VqZDdER0JwRnBfcm1zYnl4TTU5Nl9Bd2NyZTYyMjUtRGtQbWRrNEs5UTVMMEJUVlJkREVn?oc=5",
-      "date": "Wed, 09 Dec 2026 11:58:00 GMT",
-      "source": "코인리더스",
-      "score": 2
-    },
-    {
-      "title": "SBI, 리플(XRP) 혜택 내년에도 이어질까...CEO \"주주환원 계속\"",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GMXV5STAzVVdVVmp6aURWY3ZLNmtZUmY0TlhTR05Pc2NxM01GcnhLSURtQ1ZlWnpnamNNV0YwaUxSZm1uTGgwaGZ3?oc=5",
-      "date": "Wed, 09 Dec 2026 08:40:00 GMT",
-      "source": "코인리더스",
-      "score": 2
-    },
-    {
-      "title": "리플 CEO, 양자 보안 일정까지 앞당겼는데…XRP는 2년 만에 최저로 곤두박질",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWjFHUm5NNldmRXdyMTVpN2VkRFdIMlFtRHNLblhnZUVoYkdpOTZNMGJXY3NhRGhrQ05oNDg0cUdqbGFxWVVrMU0wd0NCc1psaHA1eFJBdnJfNXM0OGU4VGp6SVFxbnhPeHdKU3I2eHhqYjZsNDZUeEVBc1dfWjZQZXRJYlM?oc=5",
-      "date": "Wed, 09 Dec 2026 06:11:12 GMT",
-      "source": "글로벌이코노믹",
-      "score": 2
-    },
-    {
       "title": "리플(XRP) ETF 빠졌다…BTC엔 2억 달러 몰렸다",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xT3BXMFU4eWpib2RmLUQ2QkVEQzBWX05yZ19ZVFlockVjUlQ2clJRX0pxTVlmY1UyZUE5bFhmM05VNkFCNk1DRmlR?oc=5",
       "date": "Tue, 08 Dec 2026 22:43:18 GMT",
       "source": "코인리더스",
-      "score": 3
-    },
-    {
-      "title": "XRP 레저, 시험망서 양자내성 서명 3종 전환 시험",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CUkV5cnZGY01ieXVPb1BNWTB4cndTeTVVY19obDlKdGRhZXNsSGUwYWhCYzZ1VGxTQko3bmMzeDZ2aFNGY09QaGhPZmp0WVpwWHVLSWhxMHJRd2vSAWBBVV95cUxNVFUtcmk5WGt3VXcxRE8waUd1Um9LTWJHaHhiRld4WnhmaDhPYjg2X3hkQWRGbUhxeDBUakdZbHA3Y3I2NkV0bVNLN1lGeVdwX1FGenp0aGR1VDFQLVNqQzA?oc=5",
-      "date": "Tue, 08 Dec 2026 21:43:40 GMT",
-      "source": "토큰포스트",
-      "score": 9
-    },
-    {
-      "title": "리플, 미국 대형은행 BNY와 손잡았다…RLUSD 발행·상환 확대 추진",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85azN0b0FncS1mYm1vMHozT3llUzY4M0ZlZHlKd3NhRWFRYVhWYW1pODgtMlppc3ZveXRaQWJlX0VTeHZqZ3JmUlk5d0FzVlhLaW1vY0x5cmtUeTZteWF4QWhpSmg3Yk0yMVpCTzJYN3FWY1k?oc=5",
-      "date": "Tue, 08 Dec 2026 04:58:06 GMT",
-      "source": "디지털투데이",
       "score": 3
     }
   ]
