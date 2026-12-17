@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-17T06:48:22",
+  "generated_at": "2026-12-17T13:55:09",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.750312,
-    "price_krw": 1010.11,
-    "price_change_24h": 1.73778,
-    "price_change_7d": -7.69787,
-    "price_change_30d": -22.04004,
-    "market_cap_usd": 47825087356,
+    "price_usd": 0.760595,
+    "price_krw": 1023.63,
+    "price_change_24h": 3.96608,
+    "price_change_7d": -4.89744,
+    "price_change_30d": -21.66926,
+    "market_cap_usd": 48497154613,
     "market_cap_rank": 6,
-    "volume_24h": 1093569863,
+    "volume_24h": 1177742533,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 58.11,
-    "sentiment_votes_down": 41.89,
+    "sentiment_votes_up": 60.76,
+    "sentiment_votes_down": 39.24,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 24.88,
-    "recent_tps": 24.88,
-    "recent_tx_count": 2214,
+    "tps_24h_avg": 23.12,
+    "recent_tps": 23.12,
+    "recent_tx_count": 1896,
     "recent_ledger_count": 24,
-    "recent_window_sec": 89,
-    "ledger_seq": 109044585,
+    "recent_window_sec": 82,
+    "ledger_seq": 109051209,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-17 06:48:12 KST",
+    "updated_at": "2026-12-17 13:55:00 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -47,13 +47,6 @@
     "data_source": "news_parse"
   },
   "etf_news": [
-    {
-      "title": "리플(XRP)의 '잔인한 갈림길'…2027년 0.30달러 추락이냐, 3.50달러 부활이냐",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1qUE5oZjlzdUdLQ0gtOFJ5ekc0bUd5S0xDZWJuQWlFUGw0QVE4cEJCVjZ0Z3ZTclRxdzRFUm1ZXzdJT2gyajBQa2ln?oc=5",
-      "date": "Thu, 17 Dec 2026 00:40:00 GMT",
-      "source": "코인리더스",
-      "score": 0
-    },
     {
       "title": "[시세] 리플(XRP) 1.15% 밀려났다…0.7260달러 지킬까",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5Q1gzdlNDOWdrR3BEdnJOdV9YaUF1QzBiT0dyck15Tnl5bFRLdnlLSnAyTFUyVHZZVU9peXVGWC1ZaE5UTGRxUmhB?oc=5",
@@ -88,9 +81,23 @@
       "date": "Tue, 15 Dec 2026 11:34:52 GMT",
       "source": "토큰포스트",
       "score": 5
+    },
+    {
+      "title": "[시세] 리플(XRP) 5% 하락…0.684달러 지킬까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0c011bnlRclMweXpwUEplTVQ3T2wyRlVDY1JobTEyUGxXVGVyTU5YLW94U3hrbHN2LUJKTy1TQmpuLXU2bnUyZHpB?oc=5",
+      "date": "Tue, 15 Dec 2026 06:06:31 GMT",
+      "source": "코인리더스",
+      "score": 0
     }
   ],
   "general_news": [
+    {
+      "title": "리플은 XRP 포기했나…RLUSD 출시 2주년에 투자자들 분노 폭발",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE16UFM4RElJN1dKNEhkU24zT3d3OS1ZS1F1TzNIaDVhamttUjB6bVZmX2hCMXhPc0g0bkFERHpHWHVxOXlBeDFJMFdR?oc=5",
+      "date": "Thu, 17 Dec 2026 09:51:00 GMT",
+      "source": "코인리더스",
+      "score": 3
+    },
     {
       "title": "리플(XRP)의 '잔인한 갈림길'…2027년 0.30달러 추락이냐, 3.50달러 부활이냐",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1qUE5oZjlzdUdLQ0gtOFJ5ekc0bUd5S0xDZWJuQWlFUGw0QVE4cEJCVjZ0Z3ZTclRxdzRFUm1ZXzdJT2gyajBQa2ln?oc=5",
@@ -103,7 +110,7 @@
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5Q1gzdlNDOWdrR3BEdnJOdV9YaUF1QzBiT0dyck15Tnl5bFRLdnlLSnAyTFUyVHZZVU9peXVGWC1ZaE5UTGRxUmhB?oc=5",
       "date": "Thu, 17 Dec 2026 00:05:04 GMT",
       "source": "코인리더스",
-      "score": 2
+      "score": 3
     },
     {
       "title": "리플(XRP) 0.70달러 지지선 무너지나…고래 출금 둔화에 0.65달러 하락 가능성",
@@ -146,13 +153,6 @@
       "date": "Tue, 15 Dec 2026 17:18:43 GMT",
       "source": "제민일보",
       "score": 3
-    },
-    {
-      "title": "딥시크 AI \"리플(XRP) 5.50달러 간다\"…그전에 0.55달러 추락 견뎌야 하나?",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nVl9GYXBRWl8xRklxQzhQaDg4MEFqNUh0cFFabktLdkdnSURxeUZvRUhNZDBoMFlkRXc4SXJlbTk0SnpSVnFOM0Nn?oc=5",
-      "date": "Tue, 15 Dec 2026 13:27:00 GMT",
-      "source": "코인리더스",
-      "score": 2
     },
     {
       "title": "리플(XRP), 0.74달러대 거래…현물 ETF 유출액 차이",
