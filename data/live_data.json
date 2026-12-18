@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-18T01:53:32",
+  "generated_at": "2026-12-18T07:35:07",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.771757,
-    "price_krw": 1034.95,
-    "price_change_24h": 4.23117,
-    "price_change_7d": -1.62813,
-    "price_change_30d": -20.99708,
-    "market_cap_usd": 49196900774,
+    "price_usd": 0.760457,
+    "price_krw": 1021.98,
+    "price_change_24h": 0.62299,
+    "price_change_7d": -2.82061,
+    "price_change_30d": -22.80476,
+    "market_cap_usd": 48476554927,
     "market_cap_rank": 6,
-    "volume_24h": 1566553623,
+    "volume_24h": 1630155381,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 71.83,
-    "sentiment_votes_down": 28.17,
+    "sentiment_votes_up": 64.29,
+    "sentiment_votes_down": 35.71,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 32.92,
-    "recent_tps": 32.92,
-    "recent_tx_count": 2963,
+    "tps_24h_avg": 20.96,
+    "recent_tps": 20.96,
+    "recent_tx_count": 1886,
     "recent_ledger_count": 24,
     "recent_window_sec": 90,
-    "ledger_seq": 109062298,
+    "ledger_seq": 109067625,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-18 01:53:23 KST",
+    "updated_at": "2026-12-18 07:34:54 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -92,11 +92,11 @@
   ],
   "general_news": [
     {
-      "title": "속보 | \"업홀드 신규 XRP 디파이 상품, 시장 급변 시 출금 지연·청산 위험\"",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VbllFZEM3c3VEQ1BKYmRlUHlsYXJDY2NuWE5zWHRleWplVmdDZjMtQVNkRXVMT0VsNjZBR09TMHU1bElSZHRxWA?oc=5",
-      "date": "Fri, 18 Dec 2026 00:19:08 GMT",
-      "source": "CoinNess",
-      "score": 8
+      "title": "[시세] 리플(XRP) 1.86% 반등…0.7601달러 지킬까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAxMnUwR0YtN3dzN1NUbUplQzdHZ0U5Mmx2endvbzJQNV9KWDM1NzQtM0ZpZEJoUjJkWGpqZW5NSWhadkVReURIaUV3?oc=5",
+      "date": "Fri, 18 Dec 2026 06:04:11 GMT",
+      "source": "코인리더스",
+      "score": 2
     },
     {
       "title": "리플 고래도 기관도 매수세 위축…이제 누가 XRP 가격 끌어올릴까",
@@ -120,18 +120,11 @@
       "score": 2
     },
     {
-      "title": "속보 | 로빈후드, CRO 상장",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE50dm04bFZ0R1U1LWFXTG9sREVaTFNJbXRXRDJwT3R6WV82WmRoSjVhOGExbnlCUFlPZUZKZ1BvN0N6RGdSTHFyLQ?oc=5",
-      "date": "Wed, 16 Dec 2026 22:16:00 GMT",
+      "title": "속보 | BTC, 지난 5분간 1.95% 상승",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zWGZ5MWxROFY1MzdRbU00UUFiTklHMXgwU0RsMWkzaUNkU3FVbnYxOTRaa1B5WEMwanJZUG1QSy02OXB3bzNfeg?oc=5",
+      "date": "Wed, 16 Dec 2026 21:54:00 GMT",
       "source": "CoinNess",
       "score": 8
-    },
-    {
-      "title": "속보 | 블룸버그 애널리스트 \"BTC ETF 시장, 전형적인 슬럼프 겪고 있어\"",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43OFdxMFc1WVZTYTB2VHJBSkhHWkhlVkN5T21aZkphb2YtczZKaGFsRk52aW10b08yOFN2WWJwNi1Ka2M0OF8ycQ?oc=5",
-      "date": "Wed, 16 Dec 2026 21:32:00 GMT",
-      "source": "CoinNess",
-      "score": 9
     },
     {
       "title": "리플(XRP) 0.70달러 지지선 무너지나…고래 출금 둔화에 0.65달러 하락 가능성",
@@ -139,6 +132,13 @@
       "date": "Wed, 16 Dec 2026 12:26:00 GMT",
       "source": "코인리더스",
       "score": 2
+    },
+    {
+      "title": "속보 | \"리플 수익원 다각화·에스크로 물량 감소, XRP에 긍정적\"",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hNmZKWFpWWlFidnZEdnF5Qi1uWVlmM0dVdkktV1NRZzJlekgzMTVkcHZJSndmeGdCcUkzLUpXTTBZb05kY3lhUA?oc=5",
+      "date": "Wed, 16 Dec 2026 10:37:17 GMT",
+      "source": "CoinNess",
+      "score": 10
     },
     {
       "title": "[시세] 리플(XRP) ETF 돈 빠졌다…0.7155달러 지킬까",
@@ -155,10 +155,10 @@
       "score": 3
     },
     {
-      "title": "리플(XRP) 0.50달러까지 추락하나…연초 대비 60% 폭락에도 바닥은 아직?",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9idjQ3a096RldGcjhIaFl4VUlXR2p0eTNrcGlMbWdkZno3WEVuOWN6d3FNODBwcE84YUJwb2ZzeXJDY2FBTHJzbWNR?oc=5",
-      "date": "Tue, 15 Dec 2026 22:27:00 GMT",
-      "source": "코인리더스",
+      "title": "리플 XRP 5억 100만 개 보유한 에버노스…회사 몫 따져보니 주당 6.16개",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2VUdYREcwRWFCRTR2QjNPQ1ZKa05EX2RsNXBvSDJuWlRGSjZUaERKUzIwbGFxb2NLRjFveDBxV0FEaDVxLTQyYnBkMWpyUDlPMW1ZQjF5cmFZOXZ2TlJLeDFybTJ6clE?oc=5",
+      "date": "Tue, 15 Dec 2026 22:39:25 GMT",
+      "source": "제민일보",
       "score": 2
     }
   ]
