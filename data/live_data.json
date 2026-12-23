@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-23T14:33:16",
+  "generated_at": "2026-12-23T20:21:17",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.758348,
-    "price_krw": 1016.04,
-    "price_change_24h": 2.09112,
-    "price_change_7d": 3.60308,
-    "price_change_30d": -23.18416,
-    "market_cap_usd": 48342107860,
+    "price_usd": 0.76977,
+    "price_krw": 1030.32,
+    "price_change_24h": 3.11859,
+    "price_change_7d": 5.2718,
+    "price_change_30d": -18.39453,
+    "market_cap_usd": 49069996118,
     "market_cap_rank": 6,
-    "volume_24h": 1633074216,
+    "volume_24h": 1668370211,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 62.5,
-    "sentiment_votes_down": 37.5,
+    "sentiment_votes_up": 57.53,
+    "sentiment_votes_down": 42.47,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 62.79,
-    "recent_tps": 62.79,
-    "recent_tx_count": 5651,
+    "tps_24h_avg": 61.17,
+    "recent_tps": 61.17,
+    "recent_tx_count": 5505,
     "recent_ledger_count": 24,
     "recent_window_sec": 90,
-    "ledger_seq": 109185948,
+    "ledger_seq": 109191302,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-23 14:33:06 KST",
+    "updated_at": "2026-12-23 20:21:06 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -47,13 +47,6 @@
     "data_source": "news_parse"
   },
   "etf_news": [
-    {
-      "title": "XRP 3배 ETF 철회 신청…XRPI는 10대 1 병합",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE16cU5CdTk2MVlMYTJjb0U0Ri1SSEVqeWI0WWR3SnVCYjc3cUpRa1ZjZUtWVHBWNnd5d0RMd3BmbUl2THRnSHRxQll3?oc=5",
-      "date": "Tue, 22 Dec 2026 23:47:14 GMT",
-      "source": "코인리더스",
-      "score": 0
-    },
     {
       "title": "리플(XRP), 미국 현물 ETF 순흐름 나흘째 0",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KOGVjV0pNeHdUWmdvdHJFZm9jOGF0cUNkcDJmLWZOQjZzX290MGI2bGFlMG5kblZydFR1TGJUN1pLNm01Vlh3UU1oTmxKWVlqbzJTTW5haDBJM1NseDZrVtIBZkFVX3lxTE10YjZwWnNTdXJmRlNkMjVLZkY5WnNGUTZKcVJxN1pQallHdWlXUDctNXozMGx0N0pZc2NZSEQzTFlGOGV3c2ZsWHhUR2huVXk4Wlk1anRFSEI3dXdkcDVpZlkyWXZJQQ?oc=5",
@@ -88,6 +81,13 @@
       "date": "Mon, 21 Dec 2026 09:45:00 GMT",
       "source": "코인리더스",
       "score": 0
+    },
+    {
+      "title": "[시세] 리플(XRP), 비트코인 ETF 자금 이탈에 하락…0.8014달러 넘을까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54VGpnTWlMS2psV3EtOVVTUmxmb1lSSExHbHZRdnF3YmJFR2ktRVhKLWJHd2R4eXhlZk92a2VEMVAxeVVjdWkwSFhn?oc=5",
+      "date": "Mon, 21 Dec 2026 06:06:02 GMT",
+      "source": "코인리더스",
+      "score": 0
     }
   ],
   "general_news": [
@@ -120,13 +120,6 @@
       "score": 2
     },
     {
-      "title": "XRP 3배 ETF 철회 신청…XRPI는 10대 1 병합",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE16cU5CdTk2MVlMYTJjb0U0Ri1SSEVqeWI0WWR3SnVCYjc3cUpRa1ZjZUtWVHBWNnd5d0RMd3BmbUl2THRnSHRxQll3?oc=5",
-      "date": "Tue, 22 Dec 2026 23:47:14 GMT",
-      "source": "코인리더스",
-      "score": 2
-    },
-    {
       "title": "비트코인 4만8000달러 회복…이더리움·리플 동반 상승",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xSEoyZDhBUjBTdnByZUhqYjZtU2NQY2ZSZS1NWHVYd2ZNaGpodWpLUDBhTUFtVHhveVhxVXJxdU5EZHVyZjhLbXV3aWVzVDB0Z3ZsV3Y1dGlmMjJRSnJJNGhKVGcwLVU3TkhYSGI5azF1MGc?oc=5",
       "date": "Tue, 22 Dec 2026 22:53:01 GMT",
@@ -144,6 +137,13 @@
       "title": "리플 RLUSD 절반 넘게 컸는데…XRP 레저 몫 반토막",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8xaV9fQmlKLUFDZlhEVVROU3ZlSFBWdHBWX1Nlcnp0M3N2bkRIU1FRT2JmM2xNcllpZEMwZWpHampISV9GcV9mR3pn?oc=5",
       "date": "Tue, 22 Dec 2026 07:16:43 GMT",
+      "source": "코인리더스",
+      "score": 3
+    },
+    {
+      "title": "[시세] 리플(XRP) 0.7414달러로 밀렸다…금리·ETF 부담",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDMmlJcmdrbzNKSEZteVdPOUZTQkFEc3RMdkVkSEVPVWlCV2Zjb0g5UXFKUF91SXlxNzIzSG9JUnhMZS1jRGIwaEZB?oc=5",
+      "date": "Tue, 22 Dec 2026 06:05:54 GMT",
       "source": "코인리더스",
       "score": 3
     },
