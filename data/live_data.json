@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-22T20:56:09",
+  "generated_at": "2026-12-23T00:56:43",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.765553,
-    "price_krw": 1023.44,
-    "price_change_24h": 2.52828,
-    "price_change_7d": 1.81353,
-    "price_change_30d": -17.49546,
-    "market_cap_usd": 48811277270,
+    "price_usd": 0.770165,
+    "price_krw": 1030.43,
+    "price_change_24h": 2.22217,
+    "price_change_7d": 3.95974,
+    "price_change_30d": -16.98472,
+    "market_cap_usd": 49095380319,
     "market_cap_rank": 6,
-    "volume_24h": 1148931593,
+    "volume_24h": 1575349784,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 70.0,
-    "sentiment_votes_down": 30.0,
+    "sentiment_votes_up": 77.27,
+    "sentiment_votes_down": 22.73,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 61.52,
-    "recent_tps": 61.52,
-    "recent_tx_count": 5537,
+    "tps_24h_avg": 28.69,
+    "recent_tps": 28.69,
+    "recent_tx_count": 2582,
     "recent_ledger_count": 24,
     "recent_window_sec": 90,
-    "ledger_seq": 109169677,
+    "ledger_seq": 109173333,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-22 20:55:55 KST",
+    "updated_at": "2026-12-23 00:56:36 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -48,6 +48,13 @@
   },
   "etf_news": [
     {
+      "title": "XRP 3배 ETF 철회 신청…XRPI는 10대 1 병합",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE16cU5CdTk2MVlMYTJjb0U0Ri1SSEVqeWI0WWR3SnVCYjc3cUpRa1ZjZUtWVHBWNnd5d0RMd3BmbUl2THRnSHRxQll3?oc=5",
+      "date": "Tue, 22 Dec 2026 23:47:14 GMT",
+      "source": "코인리더스",
+      "score": 0
+    },
+    {
       "title": "리플(XRP), 미국 현물 ETF 순흐름 나흘째 0",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KOGVjV0pNeHdUWmdvdHJFZm9jOGF0cUNkcDJmLWZOQjZzX290MGI2bGFlMG5kblZydFR1TGJUN1pLNm01Vlh3UU1oTmxKWVlqbzJTTW5haDBJM1NseDZrVtIBZkFVX3lxTE10YjZwWnNTdXJmRlNkMjVLZkY5WnNGUTZKcVJxN1pQallHdWlXUDctNXozMGx0N0pZc2NZSEQzTFlGOGV3c2ZsWHhUR2huVXk4Wlk1anRFSEI3dXdkcDVpZlkyWXZJQQ?oc=5",
       "date": "Tue, 22 Dec 2026 07:19:55 GMT",
@@ -62,10 +69,17 @@
       "score": 0
     },
     {
-      "title": "XRP ETF 지수명만 바뀌었다…25%는 ‘목표 노출’",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wcHBpYmVQeFgtNXVwSjd6VmhDcnJ2RTNWMnQ5Wnl3cm00c28yX3pFbzhNcURJeTZCT1BjTzQ0WU5iQ05za3B3Vmh3?oc=5",
-      "date": "Tue, 22 Dec 2026 04:47:36 GMT",
-      "source": "코인리더스",
+      "title": "XRP ETF, 역대 최악 월간 기록…추가 하락?",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LMDQtUThobDBLZEF6Y0tVbnJhclFHODQ0MWRrYVZSUmhZVjNDdExqRWJfZG9yUDJpb09XOG9kMFh1YUp1OW1QaC10ZFJJRXBnNEhVb0xwcGNQelZYVGxMYmVyZFJ2M1BB?oc=5",
+      "date": "Mon, 21 Dec 2026 20:15:38 GMT",
+      "source": "BeInCrypto",
+      "score": 0
+    },
+    {
+      "title": "XRP ETF, 12월 급락 후 역대 최악 월 기록 전망",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TQVpIVVVMUXlNTENldHZTZVRLamNtWkVkd3JYQlNjZFY3MDF3X09YZjRaYjJ3Q2pTNkdGeG1nN0hZNDFIQUI5NFhmNnY4TU44VWNJLXUwMHNyRS1qWTgybUlvTDNUeW9ZNHBOVVVHRmQ?oc=5",
+      "date": "Mon, 21 Dec 2026 14:23:51 GMT",
+      "source": "BeInCrypto",
       "score": 0
     },
     {
@@ -74,23 +88,16 @@
       "date": "Mon, 21 Dec 2026 09:45:00 GMT",
       "source": "코인리더스",
       "score": 0
-    },
-    {
-      "title": "리플(XRP) ETF에 돈이 들어오지 않는다…역대 최악의 12월",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1zd3R4YjVJZzdvdEdBVW5TUU85VlV3NFgzdEN0VnF6bGtVdll5YThmVUZsdlBDeV9fc1ZXQThlQXp2M3FXbTRKVnN3?oc=5",
-      "date": "Mon, 21 Dec 2026 05:07:00 GMT",
-      "source": "코인리더스",
-      "score": 0
-    },
-    {
-      "title": "폴리마켓, 엑스알피 연내 2달러 회복 확률 1%…현물 ETF도 순유출 확대",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uX2lYaW5tQkhXa1BRVkg0Z0RuU0Q1enpOcFRkUUVBZE1DTG9TSm9EVnd5SGFaYkthV1FmeFJqQkNGR0cwQmZ6dFNFRDZnTW5h?oc=5",
-      "date": "Mon, 21 Dec 2026 00:06:01 GMT",
-      "source": "블루밍비트",
-      "score": 0
     }
   ],
   "general_news": [
+    {
+      "title": "XRP 3배 ETF 철회 신청…XRPI는 10대 1 병합",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE16cU5CdTk2MVlMYTJjb0U0Ri1SSEVqeWI0WWR3SnVCYjc3cUpRa1ZjZUtWVHBWNnd5d0RMd3BmbUl2THRnSHRxQll3?oc=5",
+      "date": "Tue, 22 Dec 2026 23:47:14 GMT",
+      "source": "코인리더스",
+      "score": 2
+    },
     {
       "title": "리플(XRP) 0.75달러마저 내줬다…주요 이동평균선 모두 하회",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vb0NUeGozcXJzbFFWeFkyVk9uTnRWcFRVSlhfWTlOSVRoT0l5RjlsUUFzb3BvQUptbklzam1CUEowdGFRVW5XWDhn?oc=5",
@@ -125,13 +132,6 @@
       "date": "Tue, 22 Dec 2026 06:05:54 GMT",
       "source": "코인리더스",
       "score": 3
-    },
-    {
-      "title": "XRP ETF 지수명만 바뀌었다…25%는 ‘목표 노출’",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wcHBpYmVQeFgtNXVwSjd6VmhDcnJ2RTNWMnQ5Wnl3cm00c28yX3pFbzhNcURJeTZCT1BjTzQ0WU5iQ05za3B3Vmh3?oc=5",
-      "date": "Tue, 22 Dec 2026 04:47:36 GMT",
-      "source": "코인리더스",
-      "score": 2
     },
     {
       "title": "올해 59% 폭락한 리플(XRP)…내년 0.45달러 추락 시나리오 등장",
