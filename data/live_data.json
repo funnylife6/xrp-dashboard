@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-24T00:35:11",
+  "generated_at": "2026-12-24T06:56:19",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.774383,
-    "price_krw": 1034.02,
-    "price_change_24h": 0.31048,
-    "price_change_7d": 5.66086,
-    "price_change_30d": -17.59773,
-    "market_cap_usd": 49364304022,
+    "price_usd": 0.78475,
+    "price_krw": 1048.94,
+    "price_change_24h": 2.48092,
+    "price_change_7d": 4.90405,
+    "price_change_30d": -17.94267,
+    "market_cap_usd": 50025169666,
     "market_cap_rank": 6,
-    "volume_24h": 1238987455,
+    "volume_24h": 1317495964,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 49.23,
-    "sentiment_votes_down": 50.77,
+    "sentiment_votes_up": 49.18,
+    "sentiment_votes_down": 50.82,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 35.42,
-    "recent_tps": 35.42,
-    "recent_tx_count": 3188,
+    "tps_24h_avg": 16.78,
+    "recent_tps": 16.78,
+    "recent_tx_count": 1376,
     "recent_ledger_count": 24,
-    "recent_window_sec": 90,
-    "ledger_seq": 109195211,
+    "recent_window_sec": 82,
+    "ledger_seq": 109201130,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-24 00:35:01 KST",
+    "updated_at": "2026-12-24 06:56:08 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -47,6 +47,20 @@
     "data_source": "news_parse"
   },
   "etf_news": [
+    {
+      "title": "리플, 4분기 낙폭 47.6%…현물 ETF 12월 순유출",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wNTVubGxPS1FHeC1Sa3p5YWJha3NxTWdQaWhyUE5MR3lwdUtHbl83SzlaaDV0ZGtReklWajBaVWZQSXJOdkItN0pOTS1qRDI2WkhNckI3MzJfOWtmdGRjWNIBZkFVX3lxTE1mcHg3ZThfYjltbWMtSHRLd0xLaGg5Qjg0NFRFUzdBWC1La3MwRmhoeDFsaFF2UzBmMUYyTXN6SDdJQzRLQTUyMURCVkNhUm9lWG0wQVMtc2VwZUJ4RkYwVDJEM1RJQQ?oc=5",
+      "date": "Thu, 24 Dec 2026 06:18:22 GMT",
+      "source": "토큰포스트",
+      "score": 5
+    },
+    {
+      "title": "XRP, 1주 내 15% 상승 필요…최악 4분기 피하려면",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rYWxrVDdiUU5ScEJoTl96czNfRG9WUWgzcW4zWUZoODdOckVramxTR2x2MG1kUThwRVFzQ204SVJLRmJHSU5falBaYkJ3NFl0dWxTTXN1ZXV0aVlaSXBKdlVQVEFmVEJ0aFE?oc=5",
+      "date": "Thu, 24 Dec 2026 04:28:13 GMT",
+      "source": "BeInCrypto",
+      "score": 0
+    },
     {
       "title": "[비트코인·리플 시세] 글로벌 반등에도 국내 하락…현물 ETF 2억9390만달러 유출",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnOUY0ZzliYjNiMUNnczV4RkN1M2p6c0NpV3pVTnhMR00ydnBDNHNuNWxSczEzaU1OeUFCdElmY3Nmdl9QdWhwODNhcXp6UDBJcHdURm1YemN1MjdpUVFZbnk0ektONmU5b29RNG5CQkk4dw?oc=5",
@@ -74,28 +88,28 @@
       "date": "Mon, 21 Dec 2026 20:15:38 GMT",
       "source": "BeInCrypto",
       "score": 0
-    },
-    {
-      "title": "XRP ETF, 12월 급락 후 역대 최악 월 기록 전망",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TQVpIVVVMUXlNTENldHZTZVRLamNtWkVkd3JYQlNjZFY3MDF3X09YZjRaYjJ3Q2pTNkdGeG1nN0hZNDFIQUI5NFhmNnY4TU44VWNJLXUwMHNyRS1qWTgybUlvTDNUeW9ZNHBOVVVHRmQ?oc=5",
-      "date": "Mon, 21 Dec 2026 14:23:51 GMT",
-      "source": "BeInCrypto",
-      "score": 0
-    },
-    {
-      "title": "리플(XRP) ETF 역대 최악의 한 달 직면…솔라나 ETF는 소폭 순유입",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Sd3lhcFBXcVlJNUlyWmJKUmhrSjUxeXYyOXdCXzFFaUVkSmxjSG8wTXpBQmJiaTdBWlF1TjhaZlRBUm9XSk1YNDJR?oc=5",
-      "date": "Mon, 21 Dec 2026 09:45:00 GMT",
-      "source": "코인리더스",
-      "score": 0
     }
   ],
   "general_news": [
     {
-      "title": "[시세] 리플(XRP) 반등분 상당 부분 반납…0.7964달러 넘을까",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yMDBWWFpmMVJaZ0pWdzZydnRhT2x0N0NKSVh4WFQ3M0Q4aU8wNlVoZ21lbTBBbUVOQW95Q0Mwa3d5S1VXLW5jNGNR?oc=5",
-      "date": "Thu, 24 Dec 2026 00:10:53 GMT",
+      "title": "리플, 4분기 낙폭 47.6%…현물 ETF 12월 순유출",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wNTVubGxPS1FHeC1Sa3p5YWJha3NxTWdQaWhyUE5MR3lwdUtHbl83SzlaaDV0ZGtReklWajBaVWZQSXJOdkItN0pOTS1qRDI2WkhNckI3MzJfOWtmdGRjWNIBZkFVX3lxTE1mcHg3ZThfYjltbWMtSHRLd0xLaGg5Qjg0NFRFUzdBWC1La3MwRmhoeDFsaFF2UzBmMUYyTXN6SDdJQzRLQTUyMURCVkNhUm9lWG0wQVMtc2VwZUJ4RkYwVDJEM1RJQQ?oc=5",
+      "date": "Thu, 24 Dec 2026 06:18:22 GMT",
+      "source": "토큰포스트",
+      "score": 11
+    },
+    {
+      "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xenZkUzhEcFNZUDRjT0haTm1WbVVKdjlLOGNjckZFQUVOOGJWRTdkRUVCT3FIbXl6UmF3WWJGa25JUlJfalJOekF3?oc=5",
+      "date": "Thu, 24 Dec 2026 06:01:27 GMT",
       "source": "코인리더스",
+      "score": 2
+    },
+    {
+      "title": "“양자컴퓨터 해킹 막아라”… 리플·XRP 레저 재단, 양자내성암호 도입 2027년으로 1년 앞당겨",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NQ0V4WXBKaWxCYkVCaHJZOFFfc0JSZG1OZXhJUS03SVowOHJ3em9HZDVyM2Q1akphdmlaMFVxSHBwNWIwU3dVUVJmdTdJTDBGd1ZVTzg3V0NEaFo2YTZBbGJNdElKb3g1S2V5eUo5YUw?oc=5",
+      "date": "Thu, 24 Dec 2026 02:24:10 GMT",
+      "source": "블록체인투데이",
       "score": 2
     },
     {
@@ -104,13 +118,6 @@
       "date": "Wed, 23 Dec 2026 23:52:19 GMT",
       "source": "디지털투데이",
       "score": 2
-    },
-    {
-      "title": "[비트코인·리플 시세] 글로벌 반등에도 국내 하락…현물 ETF 2억9390만달러 유출",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnOUY0ZzliYjNiMUNnczV4RkN1M2p6c0NpV3pVTnhMR00ydnBDNHNuNWxSczEzaU1OeUFCdElmY3Nmdl9QdWhwODNhcXp6UDBJcHdURm1YemN1MjdpUVFZbnk0ektONmU5b29RNG5CQkk4dw?oc=5",
-      "date": "Wed, 23 Dec 2026 22:03:59 GMT",
-      "source": "톱스타뉴스",
-      "score": 4
     },
     {
       "title": "엑스알피(리플)XRP 바이낸스 고래 입금 6년 최저…입금 우위 지갑은 두 배",
@@ -153,13 +160,6 @@
       "date": "Tue, 22 Dec 2026 06:05:54 GMT",
       "source": "코인리더스",
       "score": 3
-    },
-    {
-      "title": "XRP, 10억 개 물량 풀렸다…7억 개 다시 잠금, RLUSD와의 관계도 주목",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pZHNzMEoxLXRpUUZFMVNDTTRhVTRoeVJsVDg4VFZsRklUYVdDcERfd2o3c25QTDdwZEg4RElVR0duOUsyTnRjRFcxVXB5YjFyYVI4RWZCeE41V3pucktVTXBQTQ?oc=5",
-      "date": "Mon, 21 Dec 2026 13:16:25 GMT",
-      "source": "CBC뉴스",
-      "score": 2
     }
   ]
 }
