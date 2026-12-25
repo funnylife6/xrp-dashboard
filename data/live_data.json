@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-25T14:26:52",
+  "generated_at": "2026-12-25T19:59:43",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.820998,
-    "price_krw": 1095.01,
-    "price_change_24h": 3.4644,
-    "price_change_7d": 9.41651,
-    "price_change_30d": -8.12116,
-    "market_cap_usd": 52337143054,
+    "price_usd": 0.814774,
+    "price_krw": 1086.71,
+    "price_change_24h": 2.20434,
+    "price_change_7d": 5.70953,
+    "price_change_30d": -12.23994,
+    "market_cap_usd": 51939079812,
     "market_cap_rank": 6,
-    "volume_24h": 2227979719,
+    "volume_24h": 1320572439,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 65.85,
-    "sentiment_votes_down": 34.15,
+    "sentiment_votes_up": 69.33,
+    "sentiment_votes_down": 30.67,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 25.74,
-    "recent_tps": 25.74,
-    "recent_tx_count": 2291,
+    "tps_24h_avg": 16.48,
+    "recent_tps": 16.48,
+    "recent_tx_count": 1467,
     "recent_ledger_count": 24,
     "recent_window_sec": 89,
-    "ledger_seq": 109230295,
+    "ledger_seq": 109235452,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-25 14:26:47 KST",
+    "updated_at": "2026-12-25 19:59:36 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -113,17 +113,17 @@
       "score": 2
     },
     {
-      "title": "리플(XRP) 산타 랠리로 0.80달러 돌파…0.90달러까지 오를 수 있을까",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YQkFXNU1tLTRTemxyUEtMalNwRnpLY29JdXpHVHZ4UF82WTM2NUVfOXg1OHJBRUVqcXZqRjQtSEVJN25qVE10c0FB?oc=5",
-      "date": "Fri, 25 Dec 2026 07:11:00 GMT",
-      "source": "코인리더스",
-      "score": 2
-    },
-    {
       "title": "[시세] 리플(XRP) 4.05% 뛰었다…0.8169달러 지킬까",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1zalZJaFk1LTJjMkhNaU1fSGpPYmg4d0ZUN1FmOE1reGxxdkpUZWpueW5ESUpobnp1WU5ZRTd3WW10bHhhSkNtQTlR?oc=5",
       "date": "Fri, 25 Dec 2026 06:02:33 GMT",
       "source": "코인리더스",
+      "score": 2
+    },
+    {
+      "title": "친 리플 美 변호사 \"XRP가 증권에 해당하지 않는다는 판결은 옳다\"",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QSldpYk5LVmxQZE1Ld0FfSTVfWnNrc3ZrSThRMzlXUjhod2hYSjdyWGQ4Y0dsQk4xenRVX1h4d1BBZFpUVkJockdBSzNUZ0Fha2FiRUhaRWUwQQ?oc=5",
+      "date": "Fri, 25 Dec 2026 00:42:17 GMT",
+      "source": "PANews",
       "score": 3
     },
     {
