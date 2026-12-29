@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-29T03:50:27",
+  "generated_at": "2026-12-29T11:53:28",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.772245,
-    "price_krw": 1030.81,
-    "price_change_24h": -1.32349,
-    "price_change_7d": 2.46775,
-    "price_change_30d": -17.5894,
-    "market_cap_usd": 49228018383,
+    "price_usd": 0.755567,
+    "price_krw": 1005.61,
+    "price_change_24h": -1.26796,
+    "price_change_7d": 0.77963,
+    "price_change_30d": -17.51441,
+    "market_cap_usd": 48170407563,
     "market_cap_rank": 6,
-    "volume_24h": 1045864957,
+    "volume_24h": 990664640,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 57.89,
-    "sentiment_votes_down": 42.11,
+    "sentiment_votes_up": 52.63,
+    "sentiment_votes_down": 47.37,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 24.94,
-    "recent_tps": 24.94,
-    "recent_tx_count": 2245,
+    "tps_24h_avg": 25.02,
+    "recent_tps": 25.02,
+    "recent_tx_count": 2252,
     "recent_ledger_count": 24,
     "recent_window_sec": 90,
-    "ledger_seq": 109309615,
+    "ledger_seq": 109317113,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-29 03:50:20 KST",
+    "updated_at": "2026-12-29 11:53:22 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -47,6 +47,20 @@
     "data_source": "news_parse"
   },
   "etf_news": [
+    {
+      "title": "리플(XRP) ETF 10대 1 주식병합…카르다노·수이·아발란체도 대상, 투자자 영향은?",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MWkhqZThQcTN3T3RCeWZ2bEh4TlY3NTJWby1XblVmV0tJcl9ZRXNxYldaSUhmVHdQZXVzSWg5b09QYU9PZ3RFRkFFenRsNEFpODJ2TjR3OElaVmNQaXlSSm9BMXhBTng1?oc=5",
+      "date": "Tue, 29 Dec 2026 09:49:40 GMT",
+      "source": "CBC뉴스",
+      "score": 0
+    },
+    {
+      "title": "[시세] 리플(XRP) 반등 못 탔다…0.7733달러 넘을까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MU1VmMERRRHV0a3UxMXFCOWZ5ci00ZEc5RFZmcm9WN0UyaXJLMFhDektIdWRFd2paU3ZHM1V1R3o5Rk5MWnlRenpB?oc=5",
+      "date": "Tue, 29 Dec 2026 06:02:42 GMT",
+      "source": "코인리더스",
+      "score": 0
+    },
     {
       "title": "비트와이즈, 성탄 주간 리플 ETF 순증분 99.1% 차지",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sbmQ1OUFWRTRaaGFsbVF5QWtkVjJYZmdyN2QyRHQ0MkdGY2dmMGZ2a0szUkVEa05lRlQtWjc2UE9sQmlOcGx3cVRSRGhJR1Q0TkhmQ0liYmRjVmp5TVBaR9IBZkFVX3lxTE14NjdHZmM0MnBUeFgwYlJBSXdvc3pOZWx3dDQzQXZtZWVCaXltTEUwZWFmWkhWNkpRX1hzN05TZy1nZ3BmR3N5NURNQ1NTSDF1OV95OEZDVm1IU0RpU2hZUnVBTGtadw?oc=5",
@@ -74,36 +88,29 @@
       "date": "Sun, 27 Dec 2026 12:34:00 GMT",
       "source": "위키트리",
       "score": 0
-    },
-    {
-      "title": "[시세] 리플(XRP) 반등분 토해냈다…0.8020달러 시험대",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Td2JkWHNNY0o2c1p1bE9NT1dYcVJEb0I0TWVNUkpWQW8tbFU3YjF0c2FMcjE1X210YTlnbTVRYm9BTWhUanI0RDhn?oc=5",
-      "date": "Sat, 26 Dec 2026 06:07:02 GMT",
-      "source": "코인리더스",
-      "score": 0
-    },
-    {
-      "title": "[시세] 리플(XRP) 0.8185달러 버텼다…ETF 자금이 변수",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1UMnJGNlo4SjdnTEJZZ2hyTjFEelJYM1NVZVhrNjVtUVNVNnpLeTZ5QTJIMG9raXFWNGRXemVWM2lOS2VKanVJVmV3?oc=5",
-      "date": "Sat, 26 Dec 2026 00:04:42 GMT",
-      "source": "코인리더스",
-      "score": 0
     }
   ],
   "general_news": [
+    {
+      "title": "리플(XRP) ETF 10대 1 주식병합…카르다노·수이·아발란체도 대상, 투자자 영향은?",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MWkhqZThQcTN3T3RCeWZ2bEh4TlY3NTJWby1XblVmV0tJcl9ZRXNxYldaSUhmVHdQZXVzSWg5b09QYU9PZ3RFRkFFenRsNEFpODJ2TjR3OElaVmNQaXlSSm9BMXhBTng1?oc=5",
+      "date": "Tue, 29 Dec 2026 09:49:40 GMT",
+      "source": "CBC뉴스",
+      "score": 3
+    },
+    {
+      "title": "[시세] 리플(XRP) 반등 못 탔다…0.7733달러 넘을까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MU1VmMERRRHV0a3UxMXFCOWZ5ci00ZEc5RFZmcm9WN0UyaXJLMFhDektIdWRFd2paU3ZHM1V1R3o5Rk5MWnlRenpB?oc=5",
+      "date": "Tue, 29 Dec 2026 06:02:42 GMT",
+      "source": "코인리더스",
+      "score": 2
+    },
     {
       "title": "리플 RLUSD 이더리움 쏠림 심화…XRP 레저 비중 22%로 하락",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wVDRTakFwMUQzYk1EOG9abDBjdHpCZnRzYUFuVFpEZURwRVc3QUFaQklvUDJmei1zMVRuQUxhYTB4TW9Yb3ZvSlhZVUJMNjV3WEtmUlMwM0NhY2JBLTJPRDE4VXZZSnJjclVOdmpQQWV2VzQ?oc=5",
       "date": "Tue, 29 Dec 2026 01:07:57 GMT",
       "source": "디지털투데이",
       "score": 3
-    },
-    {
-      "title": "쿠바 공습에도 버틴 비트코인…리플(XRP)은 왜 핵심 지지선 무너졌나",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KcUNseDU5cUY5Tmt3UTEwMHhZRkhENzFqNVN1MnU2d2dXcm9OZGF0Zl9hdTNZaDBpdGpjd2Q2aTR4YzhHdjBTYjdB?oc=5",
-      "date": "Mon, 28 Dec 2026 13:32:00 GMT",
-      "source": "코인리더스",
-      "score": 2
     },
     {
       "title": "리플 스테이블코인 RLUSD, 이더리움 네트워크 비중 77%로 확대…XRP레저에선 감소",
@@ -127,6 +134,13 @@
       "score": 3
     },
     {
+      "title": "XRP, 항소 취하 뒤 1년여간 76.2% 하락",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2VElUYmx4V3kxRG5xQmZfQmJJYXVsb2xOaThfRVdrWUVNUXRRZk16TTdvaW9FR1h5TzYwTTA3S0xmUEc5QUEzMjEtSnplaW94WGV0UDNFc0QxeFVlVndKadIBZkFVX3lxTFBldFljWkNidVVnRnNVV0todlB4T2lfUWx4em9jUDJjWWhhOVgxSEc0TEVwdjZ4dHhqVmtQSVlSdGsxSkhvb3Zjcm9kaE5vMHdiTEpJazBKR1RkN2VvLUkwOXVGUUNsdw?oc=5",
+      "date": "Mon, 28 Dec 2026 04:58:14 GMT",
+      "source": "토큰포스트",
+      "score": 9
+    },
+    {
       "title": "RLUSD 6개월째 ‘이더리움만’…XRPL은 날짜 없다",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yWF9NblZBdkRRZ0tscFBycGFYY0NSUW96TFJiRUo2ZnVyRmZ0X19OVE0wODNKM0NvSDNqUFAxS1hPRzluYnJDTTdn?oc=5",
       "date": "Mon, 28 Dec 2026 01:16:22 GMT",
@@ -146,20 +160,6 @@
       "date": "Sun, 27 Dec 2026 23:15:29 GMT",
       "source": "디지털애셋",
       "score": 9
-    },
-    {
-      "title": "리플 XRP 10억 개 1월 1일 해제…7억 개는 재잠금돼 계약 밖엔 3억 개 안팎 남는다",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KQXE4ckRDMks0d0g5WkpnTG5KYjlJekhXV0UtbzYwQ1JwZkdRZE4yYU5hLWdScDZrVmliUTA4aGE5UGVLTEdKZ0t0MUhZM0FncEFqLXln?oc=5",
-      "date": "Sun, 27 Dec 2026 14:28:00 GMT",
-      "source": "위키트리",
-      "score": 2
-    },
-    {
-      "title": "속보 | 카사시우스 비트코인 또 도난...$840만 BTC 외부 이체",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82cXRDaXBHMlhCRngwRlozSG5IQVlHcENQSzVrRmZvSF9RTHU0MEZTdVRwbzBjeW1aRURZOXRwb0lRd1o0NS1hVg?oc=5",
-      "date": "Sun, 27 Dec 2026 12:24:00 GMT",
-      "source": "CoinNess",
-      "score": 8
     }
   ]
 }
