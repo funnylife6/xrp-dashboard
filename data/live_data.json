@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-29T11:53:28",
+  "generated_at": "2026-12-29T19:28:00",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.755567,
-    "price_krw": 1005.61,
-    "price_change_24h": -1.26796,
-    "price_change_7d": 0.77963,
-    "price_change_30d": -17.51441,
-    "market_cap_usd": 48170407563,
+    "price_usd": 0.745356,
+    "price_krw": 993.26,
+    "price_change_24h": -2.20842,
+    "price_change_7d": 0.45361,
+    "price_change_30d": -21.47837,
+    "market_cap_usd": 47513944762,
     "market_cap_rank": 6,
-    "volume_24h": 990664640,
+    "volume_24h": 947312797,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 52.63,
-    "sentiment_votes_down": 47.37,
+    "sentiment_votes_up": 61.54,
+    "sentiment_votes_down": 38.46,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 25.02,
-    "recent_tps": 25.02,
-    "recent_tx_count": 2252,
+    "tps_24h_avg": 33.03,
+    "recent_tps": 33.03,
+    "recent_tx_count": 3006,
     "recent_ledger_count": 24,
-    "recent_window_sec": 90,
-    "ledger_seq": 109317113,
+    "recent_window_sec": 91,
+    "ledger_seq": 109324103,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-29 11:53:22 KST",
+    "updated_at": "2026-12-29 19:27:48 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -92,6 +92,13 @@
   ],
   "general_news": [
     {
+      "title": "리플, 미국 공식 신탁은행 명단 등재…XRP는 왜 오르지 못할까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5fcFMzRDI4dU9iSElwOFRoTENsejM1M0dPMTlPdGhvREdmUW1ZLVpITTVQVkxqRUJTTEtvYjByOEdSNFM3cEpGZ0VR?oc=5",
+      "date": "Tue, 29 Dec 2026 13:00:00 GMT",
+      "source": "코인리더스",
+      "score": 3
+    },
+    {
       "title": "리플(XRP) ETF 10대 1 주식병합…카르다노·수이·아발란체도 대상, 투자자 영향은?",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MWkhqZThQcTN3T3RCeWZ2bEh4TlY3NTJWby1XblVmV0tJcl9ZRXNxYldaSUhmVHdQZXVzSWg5b09QYU9PZ3RFRkFFenRsNEFpODJ2TjR3OElaVmNQaXlSSm9BMXhBTng1?oc=5",
       "date": "Tue, 29 Dec 2026 09:49:40 GMT",
@@ -103,6 +110,13 @@
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MU1VmMERRRHV0a3UxMXFCOWZ5ci00ZEc5RFZmcm9WN0UyaXJLMFhDektIdWRFd2paU3ZHM1V1R3o5Rk5MWnlRenpB?oc=5",
       "date": "Tue, 29 Dec 2026 06:02:42 GMT",
       "source": "코인리더스",
+      "score": 3
+    },
+    {
+      "title": "XRP, 10억 개 물량 풀렸다…7억 개 다시 잠금, RLUSD와의 관계도 주목",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pZHNzMEoxLXRpUUZFMVNDTTRhVTRoeVJsVDg4VFZsRklUYVdDcERfd2o3c25QTDdwZEg4RElVR0duOUsyTnRjRFcxVXB5YjFyYVI4RWZCeE41V3pucktVTXBQTQ?oc=5",
+      "date": "Tue, 29 Dec 2026 03:13:51 GMT",
+      "source": "CBC뉴스",
       "score": 2
     },
     {
@@ -146,20 +160,6 @@
       "date": "Mon, 28 Dec 2026 01:16:22 GMT",
       "source": "코인리더스",
       "score": 2
-    },
-    {
-      "title": "XRP, 10억 개 물량 풀렸다…7억 개 다시 잠금, RLUSD와의 관계도 주목",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pZHNzMEoxLXRpUUZFMVNDTTRhVTRoeVJsVDg4VFZsRklUYVdDcERfd2o3c25QTDdwZEg4RElVR0duOUsyTnRjRFcxVXB5YjFyYVI4RWZCeE41V3pucktVTXBQTQ?oc=5",
-      "date": "Mon, 28 Dec 2026 01:01:06 GMT",
-      "source": "CBC뉴스",
-      "score": 2
-    },
-    {
-      "title": "리플 동의 없이 XRP 308억개 강제 소각 제안",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oc0ZpcXVfcXJrLTRsR3pXejgxamREYmh2Z1Npc2RISWF0cXdPQjVRR29tb3BsZ3JJeFlnT25VZElwTDRCT25MSjlkR3d6SG5GVkVhRW1Na3RDaEkycDRYa3R3QlF5MG9CNkU5Y2RrcmdoUQ?oc=5",
-      "date": "Sun, 27 Dec 2026 23:15:29 GMT",
-      "source": "디지털애셋",
-      "score": 9
     }
   ]
 }
