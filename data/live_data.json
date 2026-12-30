@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-30T07:31:05",
+  "generated_at": "2026-12-30T15:41:39",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.753681,
-    "price_krw": 1003.85,
-    "price_change_24h": -1.28749,
-    "price_change_7d": -1.62317,
-    "price_change_30d": -20.41624,
-    "market_cap_usd": 48044598590,
+    "price_usd": 0.74997,
+    "price_krw": 1001.0,
+    "price_change_24h": -0.23433,
+    "price_change_7d": -0.93649,
+    "price_change_30d": -19.47123,
+    "market_cap_usd": 47808077632,
     "market_cap_rank": 6,
-    "volume_24h": 927298324,
+    "volume_24h": 872761651,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 62.71,
-    "sentiment_votes_down": 37.29,
+    "sentiment_votes_up": 70.0,
+    "sentiment_votes_down": 30.0,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 26.74,
-    "recent_tps": 26.74,
-    "recent_tx_count": 2380,
+    "tps_24h_avg": 53.66,
+    "recent_tps": 53.66,
+    "recent_tx_count": 4829,
     "recent_ledger_count": 24,
-    "recent_window_sec": 89,
-    "ledger_seq": 109335286,
+    "recent_window_sec": 90,
+    "ledger_seq": 109342813,
     "ledger_close_sec": 0.0,
-    "load_factor": 1.0,
+    "load_factor": 555.51171875,
     "peers": 0,
-    "updated_at": "2026-12-30 07:30:54 KST",
+    "updated_at": "2026-12-30 15:41:27 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -48,6 +48,13 @@
   },
   "etf_news": [
     {
+      "title": "리플 XRP, 제미나이 답변서 2027년 말 4.75달러 가능성",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUzI4UlBiWG5hS01SWklULS1JS1daZFRNVURWSHQ0bjNIUE5kYmV1TWdYZGJ3UEtzSmItcmJjcHlWYndNZ1JZVDVZUTFzWG1EYzBLalVhTHFSaTZmSFJkUNIBZkFVX3lxTE4xRmwzazg5Q25TcVFGdVQ3VTc4SXRNbjgzUGJvMXJwNFB2X0RQaWdiWTZzU2hmNDFCN0RrVmhIOFRQTjZPTS1iZm5zblJqVWFFTzBtblNxRTJaVU5zdVNwbF9MRHVjQQ?oc=5",
+      "date": "Wed, 30 Dec 2026 14:52:43 GMT",
+      "source": "토큰포스트",
+      "score": 5
+    },
+    {
       "title": "리플 ETF에 17억 6,000만 달러 몰렸는데…XRP 가격은 왜 59% 폭락했나",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMOGYzZ19IUldtSXE5NDEwX3AzMGdoZEpHTkNXaWxQNV94UFNYVFZtMVBNTWZWVnowNFVpVm9MQUxHbFRUZmoxMy1R?oc=5",
       "date": "Wed, 30 Dec 2026 00:22:00 GMT",
@@ -58,13 +65,6 @@
       "title": "XRP(리플), -57%인데 ETF엔 돈 몰렸다...누적 순유입액 비트코인(BTC) 압도",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFByTkRWWlEwVkE3VlVERXBGMWJTSVZQeHhVMFI4RGllSFpybnFHMmVZOXhvanZWeEQyQk5OVC0zbHVCd2NsbHg3Q1hB?oc=5",
       "date": "Wed, 30 Dec 2026 00:00:00 GMT",
-      "source": "코인리더스",
-      "score": 0
-    },
-    {
-      "title": "XRP ETF 병합에 일부 옵션 하루 멈춰…30일 재개",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kRTZmXzB3a3hKYkx4bVhyWXYtV3pNYjRlenpEVHhzalByT1Jsd2xpWkhia1M5d3o1TlVVWDNWRVpveGl6YzZFT0Vn?oc=5",
-      "date": "Tue, 29 Dec 2026 23:17:19 GMT",
       "source": "코인리더스",
       "score": 0
     },
@@ -92,18 +92,18 @@
   ],
   "general_news": [
     {
-      "title": "[시세] 리플(XRP) 금리 불안에 밀렸다…0.7561달러 지킬까",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DdG9XZFNXU3VoUlREVFRUYVJjRW5lOWloQlY1c1JfUFozVW5MdDhWbFJnYktVRTREQXJncS1sZ1NmeW5hUVNFTUR3?oc=5",
-      "date": "Wed, 30 Dec 2026 06:02:55 GMT",
-      "source": "코인리더스",
-      "score": 2
+      "title": "리플 XRP, 제미나이 답변서 2027년 말 4.75달러 가능성",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUzI4UlBiWG5hS01SWklULS1JS1daZFRNVURWSHQ0bjNIUE5kYmV1TWdYZGJ3UEtzSmItcmJjcHlWYndNZ1JZVDVZUTFzWG1EYzBLalVhTHFSaTZmSFJkUNIBZkFVX3lxTE4xRmwzazg5Q25TcVFGdVQ3VTc4SXRNbjgzUGJvMXJwNFB2X0RQaWdiWTZzU2hmNDFCN0RrVmhIOFRQTjZPTS1iZm5zblJqVWFFTzBtblNxRTJaVU5zdVNwbF9MRHVjQQ?oc=5",
+      "date": "Wed, 30 Dec 2026 14:52:43 GMT",
+      "source": "토큰포스트",
+      "score": 10
     },
     {
       "title": "은행 인가 따낸 리플, 1달러 무너진 XRP…극명하게 갈린 2026년",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlNC1WRDBHVzc1N1VSa2Vqek5HT1JGWkhkZloxeUZfdHlyR2hZY0VmVXd5bFkxYzlVRVZLZF9saV83LXA4MWtCUjhINDZ2ZV9namY4SXZLUzRId0FXVzRGVWM4NkFEREVOZzBrVTlWV3lFZEU?oc=5",
       "date": "Wed, 30 Dec 2026 01:11:32 GMT",
       "source": "디지털투데이",
-      "score": 3
+      "score": 4
     },
     {
       "title": "리플 ETF에 17억 6,000만 달러 몰렸는데…XRP 가격은 왜 59% 폭락했나",
@@ -113,25 +113,11 @@
       "score": 3
     },
     {
-      "title": "[시세] 리플(XRP) 랠리 식었다…0.8103달러 넘을까",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1qbjd1LUo1YnVPTzYxYi1aY0FvQnNUbGlhdHVuaTcweF83NEZtb2FFTjV1a05Ic1k5bTEtWGlUTk42YWl6czVtZ0RR?oc=5",
-      "date": "Wed, 30 Dec 2026 00:01:44 GMT",
-      "source": "코인리더스",
-      "score": 2
-    },
-    {
       "title": "XRP(리플), -57%인데 ETF엔 돈 몰렸다...누적 순유입액 비트코인(BTC) 압도",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFByTkRWWlEwVkE3VlVERXBGMWJTSVZQeHhVMFI4RGllSFpybnFHMmVZOXhvanZWeEQyQk5OVC0zbHVCd2NsbHg3Q1hB?oc=5",
       "date": "Wed, 30 Dec 2026 00:00:00 GMT",
       "source": "코인리더스",
       "score": 3
-    },
-    {
-      "title": "XRP ETF 병합에 일부 옵션 하루 멈춰…30일 재개",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5kRTZmXzB3a3hKYkx4bVhyWXYtV3pNYjRlenpEVHhzalByT1Jsd2xpWkhia1M5d3o1TlVVWDNWRVpveGl6YzZFT0Vn?oc=5",
-      "date": "Tue, 29 Dec 2026 23:17:19 GMT",
-      "source": "코인리더스",
-      "score": 2
     },
     {
       "title": "리플(XRP) ETF 10대 1 주식병합…카르다노·수이·아발란체도 대상, 투자자 영향은?",
@@ -141,13 +127,6 @@
       "score": 3
     },
     {
-      "title": "[시세] 리플(XRP) 반등 못 탔다…0.7733달러 넘을까",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MU1VmMERRRHV0a3UxMXFCOWZ5ci00ZEc5RFZmcm9WN0UyaXJLMFhDektIdWRFd2paU3ZHM1V1R3o5Rk5MWnlRenpB?oc=5",
-      "date": "Tue, 29 Dec 2026 06:02:42 GMT",
-      "source": "코인리더스",
-      "score": 2
-    },
-    {
       "title": "XRP, 10억 개 물량 풀렸다…7억 개 다시 잠금, RLUSD와의 관계도 주목",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pZHNzMEoxLXRpUUZFMVNDTTRhVTRoeVJsVDg4VFZsRklUYVdDcERfd2o3c25QTDdwZEg4RElVR0duOUsyTnRjRFcxVXB5YjFyYVI4RWZCeE41V3pucktVTXBQTQ?oc=5",
       "date": "Tue, 29 Dec 2026 03:13:51 GMT",
@@ -155,9 +134,30 @@
       "score": 2
     },
     {
-      "title": "[시세] 리플(XRP) 0.7722달러 밀렸다…반도체 갈등 여파",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xQ3dGM010VEJlVnZJTm5xVjdvSzMxcXN3Yi1pd05sMzI5ZmUxZk5hSHRWejNINVAzNGdTQnBzbE5idGl1M2J2dFBn?oc=5",
-      "date": "Tue, 29 Dec 2026 00:01:56 GMT",
+      "title": "리플 스테이블코인 RLUSD, 이더리움 네트워크 비중 77%로 확대…XRP레저에선 감소",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zN2xseWx1cUtLaEFEZHBpMURPMUZzdUE2R0Y1VTlJNTRtb3RnLUxMR00zQ2xPZ2VkcFZXZ2VNYl9qTWdpSVBpTVluSkU3S0RB?oc=5",
+      "date": "Mon, 28 Dec 2026 11:16:18 GMT",
+      "source": "블루밍비트",
+      "score": 3
+    },
+    {
+      "title": "리플 달러 결제망 커진다…국내 디지털결제주도 들썩일까",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sZWVYUVpwLVpvSmxsRDFOaENxXzhwOU5laHNQS3FpYzZNcHRmZHF4b0pURllEMUdNWlU5NWd2NDBzckNNaV9YeENud1U2VnNXMk9lVUt3UmFfdnFMMnd4QkxfUDI4U09yNElUbUdEWTRCa0E?oc=5",
+      "date": "Mon, 28 Dec 2026 10:26:49 GMT",
+      "source": "핀포인트뉴스",
+      "score": 2
+    },
+    {
+      "title": "리플, 사업 확대에도 2026년 XRP 가격 급락",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdTlqRkpLNnB2OEFaOWotenJBM3hiWkVEdFppeGFpV084YUZCUUp6V2NRN3VzYWxNSWw5WVM1SzMzUnNCTFhSQmhpaXZBbDJ6Rm1iOXZKVm13OE9KM1VXTFozUkEwcmhocDZiU3dZcF91QUIwY2NpMUxldFJpbEtFQXE5c2tLZ2pBTGdsNHlNNEVhMkFEcG5Idy0yaG9lbjIwdE12OUJqTVlOdERtME5PVXJEYmtoUTBKU2VOYTRpOU1wcmsxYzgtZ0FjdDRSQnlyWTRiUzFtSW1XaElDbHNXTGo3QTk5QkVaLVdZN0NEeldlQzRKTlV2RDZYYXJpd2dySllQX3lrRjJ6aEE1UkVuNg?oc=5",
+      "date": "Mon, 28 Dec 2026 09:30:00 GMT",
+      "source": "IDNFinancials",
+      "score": 3
+    },
+    {
+      "title": "RLUSD 6개월째 ‘이더리움만’…XRPL은 날짜 없다",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yWF9NblZBdkRRZ0tscFBycGFYY0NSUW96TFJiRUo2ZnVyRmZ0X19OVE0wODNKM0NvSDNqUFAxS1hPRzluYnJDTTdn?oc=5",
+      "date": "Mon, 28 Dec 2026 01:16:22 GMT",
       "source": "코인리더스",
       "score": 2
     }
