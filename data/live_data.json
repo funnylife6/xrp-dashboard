@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-31T09:41:06",
+  "generated_at": "2026-12-31T17:38:31",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.757969,
-    "price_krw": 1009.47,
-    "price_change_24h": 0.35161,
-    "price_change_7d": -4.09456,
-    "price_change_30d": -20.47281,
-    "market_cap_usd": 48317951782,
+    "price_usd": 0.733544,
+    "price_krw": 976.31,
+    "price_change_24h": -1.56378,
+    "price_change_7d": -10.34482,
+    "price_change_30d": -22.90683,
+    "market_cap_usd": 46768551394,
     "market_cap_rank": 6,
-    "volume_24h": 1208483230,
+    "volume_24h": 1359556470,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 68.25,
-    "sentiment_votes_down": 31.75,
+    "sentiment_votes_up": 68.66,
+    "sentiment_votes_down": 31.34,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 51.59,
-    "recent_tps": 51.59,
-    "recent_tx_count": 5056,
+    "tps_24h_avg": 48.91,
+    "recent_tps": 48.91,
+    "recent_tx_count": 4402,
     "recent_ledger_count": 24,
-    "recent_window_sec": 98,
-    "ledger_seq": 109359508,
+    "recent_window_sec": 90,
+    "ledger_seq": 109366877,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-31 09:41:00 KST",
+    "updated_at": "2026-12-31 17:38:26 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -48,6 +48,13 @@
   },
   "etf_news": [
     {
+      "title": "리플 ETF, 하루 351만5400달러 순유입",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xaTdLUHVyd1djeWhZLXJ6MXZoTDVJXy0wS1REN09kYW5CeEF0QlREYVQ4dnhrblhtb3BxeXh1c3ZEX2ktQWw1RXlGSmZreS12enlIcWd2b0I2VjcwSnNicdIBZkFVX3lxTE5mWWRKZEZzS0o4WURlWDI1VzdYdXB2U3cwQk1uQTVKeDBMOXZ4N2lzek95MDVacE9IZElmUmRxU1V6RTlzQ1VkX0dpNW9kTVJYY1dNRjJwNXA3SGhoc1JCNXZMenFFUQ?oc=5",
+      "date": "Thu, 31 Dec 2026 13:32:15 GMT",
+      "source": "토큰포스트",
+      "score": 5
+    },
+    {
       "title": "리플 ETF, 연간 4억5800만개 순증…12월은 순감",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZTFhY2poZnZjSjloVVdpWUVkb19jS1JsZUU5TmNHaDhnQW94RzQyYWItYXFCdTRoYkRrSzZ6YjR2XzRxYy14MTloWkxGLXJPcFhBc0k0NnA2a3U4b0dSZNIBZkFVX3lxTE00b0tTWlh3bUlWdEZfNmQxYVV1SmQtaHUtY25pS2VTbGNkNXJXWlV4SUI1T2NTR2hYdDlmNEZMVkROWlJKaEt2LU5MeVFvWXZYUnI4ZUZ0MF9ZTV91d3A3eG5fTzJhQQ?oc=5",
       "date": "Wed, 30 Dec 2026 22:28:29 GMT",
@@ -58,13 +65,6 @@
       "title": "리플(XRP), 최근 90일 49.5% 하락…ETF 순유출",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtY242NllJeFloUHNJWnNoemQxNjhIa2h2TS1zTFg5eVg5VTh1T2EwQUg2ZW9LZ1l2ZWdxbWtKdENDeHhOTGNfcElyc1pnRTIwT1ZTc1E0VjFHbWZFcENNbtIBZkFVX3lxTE1QS2ZrUTRnOExnXzNpVDF0bW1oM0pmRlFRaHJtMkZ1SzM0ZmhleEg3ZVRaeFoybTNiY3pYbkZHY2tMRGZBS0VwRDRuYmloSGxOMXRoVVh6NGlka3AyNTZLVUNrYkhldw?oc=5",
       "date": "Wed, 30 Dec 2026 19:00:01 GMT",
-      "source": "토큰포스트",
-      "score": 5
-    },
-    {
-      "title": "리플 XRP, 제미나이 답변서 2027년 말 4.75달러 가능성",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUzI4UlBiWG5hS01SWklULS1JS1daZFRNVURWSHQ0bjNIUE5kYmV1TWdYZGJ3UEtzSmItcmJjcHlWYndNZ1JZVDVZUTFzWG1EYzBLalVhTHFSaTZmSFJkUNIBZkFVX3lxTE4xRmwzazg5Q25TcVFGdVQ3VTc4SXRNbjgzUGJvMXJwNFB2X0RQaWdiWTZzU2hmNDFCN0RrVmhIOFRQTjZPTS1iZm5zblJqVWFFTzBtblNxRTJaVU5zdVNwbF9MRHVjQQ?oc=5",
-      "date": "Wed, 30 Dec 2026 14:52:43 GMT",
       "source": "토큰포스트",
       "score": 5
     },
@@ -92,18 +92,32 @@
   ],
   "general_news": [
     {
-      "title": "리플(XRP) 150만개, 바이낸스 이동 자산 평가액의 2.8%",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QZjYxVVh0YzBvNTJ2UzdhaUJUWGU5Z3otZjh2cTF0ZHJrekNuT0I5a3EwUVA1RFJaTTEydFptcmdEQ1ltbmNxTjROdzRsZzFmbjl1Sk9oaTlhbnl2QlI4ddIBZkFVX3lxTE9NWi14VXRyZXZ4am9qQzdJNlFHRnhreE1HaXpYN3p3SXBDMndDb0t3VUtWdGxJaGlfbW80V3pYOVNHOTR0bmV4enc1QXdWNWE1SEU0NnpYRjQ5eFRQOGlMWE44c1VPdw?oc=5",
-      "date": "Thu, 31 Dec 2026 09:07:26 GMT",
+      "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZEp5YmR5SEJkMkgweTNjelBPYVRDRWVTY1h0Smk1THRnUEtlc0RBRy1yeVNoZWlOd0dMMFlNYnRtN1dxeWhpSjBMSVJpaGJaTmRqZ2sweTE?oc=5",
+      "date": "Thu, 31 Dec 2026 17:26:53 GMT",
+      "source": "블록미디어",
+      "score": 4
+    },
+    {
+      "title": "속보 | 분석 “XRP, $0.78 돌파 시 추가 상승…$0.74 이탈 시 $0.6까지 하락 가능”",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94eHhpT180dlJzTURNbGZzSWNOSHpRMUgtQXBDaUEwN1NBazMwM2xKYXRfRzVVbjdiYUNSUnhQVmhZUzc1aUljVA?oc=5",
+      "date": "Thu, 31 Dec 2026 16:23:13 GMT",
+      "source": "CoinNess",
+      "score": 9
+    },
+    {
+      "title": "리플(XRP), 국내 평가액 23.5%…연말 수요와 별개",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wZzBOVU5kQThpU0dRM2tJaXNJbklyZWZBMlhockdNWE92YzRfNHNDV180aHlIUGdHZmp2cThTZjlyek53NEFBYjhuUGdKSDVFTjBJUVd6clVrVGM0YmdZYdIBZkFVX3lxTE5NeFQyQzNXSFZoTTZ6enAyU3otSFZ0RHd5Y0dtOE5GZzJ2T19odDBtbHFyTG5jcEhCQ3ZSbldCN2hwcWo5SnZsc1YyZEVIRHg4Y1dGWkxNQkI5VEdOOEZ4THo2U3V6dw?oc=5",
+      "date": "Thu, 31 Dec 2026 14:00:03 GMT",
       "source": "토큰포스트",
       "score": 9
     },
     {
-      "title": "리플(XRP), 24시간 1.26% 반등에도 1달러선 아래",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJTVIyT0RaWndINnRBS3BBa3JIMy1maGpUZTJjTURiMk5oa0RKYlYyUTBvbEI5dzFpNndmWVhQMUF2MnE0b3NkT09Ua29aVDNKRTFFVl8tQXdqblJXSXRvStIBZkFVX3lxTE9IZDBEUnFhazFXbUJYVE1sZ0l3WlF3VzZOYUVBSWFIRUh6S3lsQ2lCcTBNY2pEZTZERjEtZ3hXOGRrYUxrcERGdDRjamU2TW4xNjN5WFNMbjgtWW5faVY0eGlvcjluUQ?oc=5",
-      "date": "Thu, 31 Dec 2026 08:34:29 GMT",
-      "source": "토큰포스트",
-      "score": 9
+      "title": "리플·스텔라루멘 동반 반등…기나긴 하락장 끝낼 수 있을까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wYmFqdWd0eW1tTmZiemVUbFhLTHNZUnQ4T2twN0hEMGl1aExoUXBGYl9GTVlZbkNMdnNuWkczN3B2cE9fNzFIZFB3?oc=5",
+      "date": "Thu, 31 Dec 2026 11:36:00 GMT",
+      "source": "코인리더스",
+      "score": 2
     },
     {
       "title": "[시세] 리플(XRP) 숏 청산 타고 반등…0.7861달러 넘을까",
@@ -118,20 +132,6 @@
       "date": "Wed, 30 Dec 2026 19:00:01 GMT",
       "source": "토큰포스트",
       "score": 10
-    },
-    {
-      "title": "리플 XRP, 제미나이 답변서 2027년 말 4.75달러 가능성",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUzI4UlBiWG5hS01SWklULS1JS1daZFRNVURWSHQ0bjNIUE5kYmV1TWdYZGJ3UEtzSmItcmJjcHlWYndNZ1JZVDVZUTFzWG1EYzBLalVhTHFSaTZmSFJkUNIBZkFVX3lxTE4xRmwzazg5Q25TcVFGdVQ3VTc4SXRNbjgzUGJvMXJwNFB2X0RQaWdiWTZzU2hmNDFCN0RrVmhIOFRQTjZPTS1iZm5zblJqVWFFTzBtblNxRTJaVU5zdVNwbF9MRHVjQQ?oc=5",
-      "date": "Wed, 30 Dec 2026 14:52:43 GMT",
-      "source": "토큰포스트",
-      "score": 10
-    },
-    {
-      "title": "리플(XRP) 13년 역사상 다섯 번째 대폭락! 과거 최장 약세장만 790일",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5pbWFSbmdiSFhkWVpjc2R6WjNfMHB3M1YtSnEzRlN4NjlfY0hOMVN1c0NCdmo5QUtsQU1rWUltcXc1T0Nub2NoLWln?oc=5",
-      "date": "Wed, 30 Dec 2026 12:11:00 GMT",
-      "source": "코인리더스",
-      "score": 2
     },
     {
       "title": "리플 ETF에 17억 6,000만 달러 몰렸는데…XRP 가격은 왜 59% 폭락했나",
