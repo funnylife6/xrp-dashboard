@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-30T21:45:00",
+  "generated_at": "2026-12-31T02:04:23",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.747174,
-    "price_krw": 997.68,
-    "price_change_24h": 0.08593,
-    "price_change_7d": -3.21756,
-    "price_change_30d": -19.36338,
-    "market_cap_usd": 47629844562,
+    "price_usd": 0.765868,
+    "price_krw": 1020.92,
+    "price_change_24h": 2.13846,
+    "price_change_7d": -1.0441,
+    "price_change_30d": -18.28952,
+    "market_cap_usd": 48821524113,
     "market_cap_rank": 6,
-    "volume_24h": 929717466,
+    "volume_24h": 1197040956,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 64.91,
-    "sentiment_votes_down": 35.09,
+    "sentiment_votes_up": 69.84,
+    "sentiment_votes_down": 30.16,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 29.21,
-    "recent_tps": 29.21,
-    "recent_tx_count": 2629,
+    "tps_24h_avg": 41.53,
+    "recent_tps": 41.53,
+    "recent_tx_count": 3779,
     "recent_ledger_count": 24,
-    "recent_window_sec": 90,
-    "ledger_seq": 109348423,
+    "recent_window_sec": 91,
+    "ledger_seq": 109352405,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2026-12-30 21:44:49 KST",
+    "updated_at": "2026-12-31 02:04:12 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -47,6 +47,13 @@
     "data_source": "news_parse"
   },
   "etf_news": [
+    {
+      "title": "리플 ETF, 연간 4억5800만개 순증…12월은 순감",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZTFhY2poZnZjSjloVVdpWUVkb19jS1JsZUU5TmNHaDhnQW94RzQyYWItYXFCdTRoYkRrSzZ6YjR2XzRxYy14MTloWkxGLXJPcFhBc0k0NnA2a3U4b0dSZNIBZkFVX3lxTE00b0tTWlh3bUlWdEZfNmQxYVV1SmQtaHUtY25pS2VTbGNkNXJXWlV4SUI1T2NTR2hYdDlmNEZMVkROWlJKaEt2LU5MeVFvWXZYUnI4ZUZ0MF9ZTV91d3A3eG5fTzJhQQ?oc=5",
+      "date": "Wed, 30 Dec 2026 22:28:29 GMT",
+      "source": "토큰포스트",
+      "score": 5
+    },
     {
       "title": "리플(XRP), 최근 90일 49.5% 하락…ETF 순유출",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtY242NllJeFloUHNJWnNoemQxNjhIa2h2TS1zTFg5eVg5VTh1T2EwQUg2ZW9LZ1l2ZWdxbWtKdENDeHhOTGNfcElyc1pnRTIwT1ZTc1E0VjFHbWZFcENNbtIBZkFVX3lxTE1QS2ZrUTRnOExnXzNpVDF0bW1oM0pmRlFRaHJtMkZ1SzM0ZmhleEg3ZVRaeFoybTNiY3pYbkZHY2tMRGZBS0VwRDRuYmloSGxOMXRoVVh6NGlka3AyNTZLVUNrYkhldw?oc=5",
@@ -81,13 +88,6 @@
       "date": "Tue, 29 Dec 2026 09:49:40 GMT",
       "source": "CBC뉴스",
       "score": 0
-    },
-    {
-      "title": "비트와이즈, 성탄 주간 리플 ETF 순증분 99.1% 차지",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sbmQ1OUFWRTRaaGFsbVF5QWtkVjJYZmdyN2QyRHQ0MkdGY2dmMGZ2a0szUkVEa05lRlQtWjc2UE9sQmlOcGx3cVRSRGhJR1Q0TkhmQ0liYmRjVmp5TVBaR9IBZkFVX3lxTE14NjdHZmM0MnBUeFgwYlJBSXdvc3pOZWx3dDQzQXZtZWVCaXltTEUwZWFmWkhWNkpRX1hzN05TZy1nZ3BmR3N5NURNQ1NTSDF1OV95OEZDVm1IU0RpU2hZUnVBTGtadw?oc=5",
-      "date": "Mon, 28 Dec 2026 23:06:46 GMT",
-      "source": "토큰포스트",
-      "score": 5
     }
   ],
   "general_news": [
@@ -127,13 +127,6 @@
       "score": 2
     },
     {
-      "title": "은행 인가 따낸 리플, 1달러 무너진 XRP…극명하게 갈린 2026년",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlNC1WRDBHVzc1N1VSa2Vqek5HT1JGWkhkZloxeUZfdHlyR2hZY0VmVXd5bFkxYzlVRVZLZF9saV83LXA4MWtCUjhINDZ2ZV9namY4SXZLUzRId0FXVzRGVWM4NkFEREVOZzBrVTlWV3lFZEU?oc=5",
-      "date": "Wed, 30 Dec 2026 01:11:32 GMT",
-      "source": "디지털투데이",
-      "score": 3
-    },
-    {
       "title": "리플 ETF에 17억 6,000만 달러 몰렸는데…XRP 가격은 왜 59% 폭락했나",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMOGYzZ19IUldtSXE5NDEwX3AzMGdoZEpHTkNXaWxQNV94UFNYVFZtMVBNTWZWVnowNFVpVm9MQUxHbFRUZmoxMy1R?oc=5",
       "date": "Wed, 30 Dec 2026 00:22:00 GMT",
@@ -146,6 +139,13 @@
       "date": "Wed, 30 Dec 2026 00:00:00 GMT",
       "source": "코인리더스",
       "score": 3
+    },
+    {
+      "title": "리플(XRP), 3차 대규모 상승파동 시작되나…18달러·117달러 넘어 333달러 전망까지",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTEtWV3JrYU9aX2Utd0xaaHk3NmpCMDFaajRKSWw0Rmo5M3BuTXVfSHNYNzRGdGtkR2RVdHpoM1RGUTJ1M0pEWEx0NHNhY3BaVU55TjVZLV93bmQ0Q2hrRlF4TQ?oc=5",
+      "date": "Tue, 29 Dec 2026 21:50:31 GMT",
+      "source": "CBC뉴스",
+      "score": 2
     },
     {
       "title": "리플(XRP) ETF 10대 1 주식병합…카르다노·수이·아발란체도 대상, 투자자 영향은?",
