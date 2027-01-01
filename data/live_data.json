@@ -1,37 +1,37 @@
 {
-  "generated_at": "2027-01-01T03:36:51",
+  "generated_at": "2027-01-01T12:00:42",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.741402,
-    "price_krw": 986.67,
-    "price_change_24h": -3.43567,
-    "price_change_7d": -8.59806,
-    "price_change_30d": -21.53635,
-    "market_cap_usd": 47262197226,
+    "price_usd": 0.749238,
+    "price_krw": 997.1,
+    "price_change_24h": -1.28452,
+    "price_change_7d": -9.24124,
+    "price_change_30d": -20.06086,
+    "market_cap_usd": 47761389930,
     "market_cap_rank": 6,
-    "volume_24h": 1135141501,
+    "volume_24h": 990617285,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 64.0,
-    "sentiment_votes_down": 36.0,
+    "sentiment_votes_up": 65.38,
+    "sentiment_votes_down": 34.62,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 18.98,
-    "recent_tps": 18.98,
-    "recent_tx_count": 1537,
+    "tps_24h_avg": 21.76,
+    "recent_tps": 21.76,
+    "recent_tx_count": 1937,
     "recent_ledger_count": 24,
-    "recent_window_sec": 81,
-    "ledger_seq": 109376253,
+    "recent_window_sec": 89,
+    "ledger_seq": 109384212,
     "ledger_close_sec": 0.0,
-    "load_factor": 1009.48046875,
+    "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2027-01-01 03:36:40 KST",
+    "updated_at": "2027-01-01 12:00:31 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -48,9 +48,9 @@
   },
   "etf_news": [
     {
-      "title": "[시세] 리플(XRP) 반등분 털렸다…0.7407달러 되찾을까",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkOHBqVkx3d3NnTTFvMXlmMWRPaVpKbXJqRFNlUGQ3RG9xanF3eDBZZzJPbzl4TWtCckdmRFRwNk9xS01UMU1MTEZ3?oc=5",
-      "date": "Fri, 01 Jan 2027 00:03:11 GMT",
+      "title": "[시세] 리플(XRP) 3.57% 하락…0.7395달러 시험대",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtRFNaOU5ta2syekxoSWItbFJZRWpMT05uYnFxeXN4NllJdHdnSFM5LS13alpocUVwZ1I3LVlEUHJUNlQ0cUlPWG5R?oc=5",
+      "date": "Fri, 01 Jan 2027 06:08:07 GMT",
       "source": "코인리더스",
       "score": 0
     },
@@ -92,6 +92,27 @@
   ],
   "general_news": [
     {
+      "title": "리플의 XRP, 2년 연속 하락 끝낼까? 2027년 최고 21.50달러 전망",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LazNPY1FXUGFnQnRGakpGVVU5OHhtbUwxMVljdWZlVmZJTmJlbXhzMG5OZDdpQ2VjSXJOZXlmeFdySVVHY2JZVEVR?oc=5",
+      "date": "Fri, 01 Jan 2027 10:41:00 GMT",
+      "source": "코인리더스",
+      "score": 2
+    },
+    {
+      "title": "리플(XRP), 롱 계정 68.7%에도 1시간 매수 체결 열세",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTXI4VWtPTThwN0Z4UGtpVUswOHotODFQUjd2RWtNdVVFN0VDVzMzcnZTWFBmWFFGaUlGY1FFLWI5VEVCMXdrNVJpa1lqVUFLYUU1R0E2MFZrcW5TLVB6ddIBZkFVX3lxTE9HZ3BzaVo0dVcxN1RuQTRWYmNDYW45OE53ZW55UGZWODV4MDdvUnlKNHE1TDcwUjJqOFVzeEpwOWhIejNaS19TRmtTZmRlcERKVk9pTUhqZW9RVGcxdFpqaUROeE5YUQ?oc=5",
+      "date": "Fri, 01 Jan 2027 07:32:15 GMT",
+      "source": "토큰포스트",
+      "score": 9
+    },
+    {
+      "title": "[시세] 리플(XRP) 3.57% 하락…0.7395달러 시험대",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtRFNaOU5ta2syekxoSWItbFJZRWpMT05uYnFxeXN4NllJdHdnSFM5LS13alpocUVwZ1I3LVlEUHJUNlQ0cUlPWG5R?oc=5",
+      "date": "Fri, 01 Jan 2027 06:08:07 GMT",
+      "source": "코인리더스",
+      "score": 2
+    },
+    {
       "title": "[시세] 리플(XRP) 반등분 털렸다…0.7407달러 되찾을까",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkOHBqVkx3d3NnTTFvMXlmMWRPaVpKbXJqRFNlUGQ3RG9xanF3eDBZZzJPbzl4TWtCckdmRFRwNk9xS01UMU1MTEZ3?oc=5",
       "date": "Fri, 01 Jan 2027 00:03:11 GMT",
@@ -113,34 +134,6 @@
       "score": 4
     },
     {
-      "title": "속보 | 분석 “XRP, $0.78 돌파 시 추가 상승…$0.74 이탈 시 $0.6까지 하락 가능”",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94eHhpT180dlJzTURNbGZzSWNOSHpRMUgtQXBDaUEwN1NBazMwM2xKYXRfRzVVbjdiYUNSUnhQVmhZUzc1aUljVA?oc=5",
-      "date": "Thu, 31 Dec 2026 16:15:55 GMT",
-      "source": "CoinNess",
-      "score": 9
-    },
-    {
-      "title": "리플(XRP), 국내 평가액 23.5%…연말 수요와 별개",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wZzBOVU5kQThpU0dRM2tJaXNJbklyZWZBMlhockdNWE92YzRfNHNDV180aHlIUGdHZmp2cThTZjlyek53NEFBYjhuUGdKSDVFTjBJUVd6clVrVGM0YmdZYdIBZkFVX3lxTE5NeFQyQzNXSFZoTTZ6enAyU3otSFZ0RHd5Y0dtOE5GZzJ2T19odDBtbHFyTG5jcEhCQ3ZSbldCN2hwcWo5SnZsc1YyZEVIRHg4Y1dGWkxNQkI5VEdOOEZ4THo2U3V6dw?oc=5",
-      "date": "Thu, 31 Dec 2026 14:00:03 GMT",
-      "source": "토큰포스트",
-      "score": 9
-    },
-    {
-      "title": "리플(XRP) 연말 1달러 확률 79%였는데…한 달 만에 1%로 꺼졌다",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiN0FWYjlfNkZpVTRHcHJ6LTBnLTJyOE81UUxfLVVsVzhGOVhCc3ktZDNXNHRZcUNhUkZReWRMbE5WMk1Ic3lzWndR?oc=5",
-      "date": "Thu, 31 Dec 2026 13:09:32 GMT",
-      "source": "코인리더스",
-      "score": 2
-    },
-    {
-      "title": "리플(XRP), 24시간 1.26% 반등에도 1달러선 아래",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJTVIyT0RaWndINnRBS3BBa3JIMy1maGpUZTJjTURiMk5oa0RKYlYyUTBvbEI5dzFpNndmWVhQMUF2MnE0b3NkT09Ua29aVDNKRTFFVl8tQXdqblJXSXRvStIBZkFVX3lxTE9IZDBEUnFhazFXbUJYVE1sZ0l3WlF3VzZOYUVBSWFIRUh6S3lsQ2lCcTBNY2pEZTZERjEtZ3hXOGRrYUxrcERGdDRjamU2TW4xNjN5WFNMbjgtWW5faVY0eGlvcjluUQ?oc=5",
-      "date": "Thu, 31 Dec 2026 08:34:29 GMT",
-      "source": "토큰포스트",
-      "score": 9
-    },
-    {
       "title": "리플 XRP, 제미나이 답변서 2027년 말 4.75달러 가능성",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XUzI4UlBiWG5hS01SWklULS1JS1daZFRNVURWSHQ0bjNIUE5kYmV1TWdYZGJ3UEtzSmItcmJjcHlWYndNZ1JZVDVZUTFzWG1EYzBLalVhTHFSaTZmSFJkUNIBZkFVX3lxTE4xRmwzazg5Q25TcVFGdVQ3VTc4SXRNbjgzUGJvMXJwNFB2X0RQaWdiWTZzU2hmNDFCN0RrVmhIOFRQTjZPTS1iZm5zblJqVWFFTzBtblNxRTJaVU5zdVNwbF9MRHVjQQ?oc=5",
       "date": "Wed, 30 Dec 2026 14:52:43 GMT",
@@ -160,6 +153,13 @@
       "date": "Tue, 29 Dec 2026 09:49:40 GMT",
       "source": "CBC뉴스",
       "score": 3
+    },
+    {
+      "title": "XRP, 10억 개 물량 풀렸다…7억 개 다시 잠금, RLUSD와의 관계도 주목",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pZHNzMEoxLXRpUUZFMVNDTTRhVTRoeVJsVDg4VFZsRklUYVdDcERfd2o3c25QTDdwZEg4RElVR0duOUsyTnRjRFcxVXB5YjFyYVI4RWZCeE41V3pucktVTXBQTQ?oc=5",
+      "date": "Tue, 29 Dec 2026 03:13:51 GMT",
+      "source": "CBC뉴스",
+      "score": 2
     }
   ]
 }
