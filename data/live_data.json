@@ -1,37 +1,37 @@
 {
-  "generated_at": "2027-01-01T19:39:51",
+  "generated_at": "2027-01-02T01:03:25",
   "timezone": "Asia/Seoul",
   "info": {
-    "price_usd": 0.751554,
-    "price_krw": 1000.18,
-    "price_change_24h": 1.66499,
-    "price_change_7d": -7.71834,
-    "price_change_30d": -19.4509,
-    "market_cap_usd": 47909015202,
+    "price_usd": 0.717454,
+    "price_krw": 954.59,
+    "price_change_24h": -2.96594,
+    "price_change_7d": -12.34823,
+    "price_change_30d": -22.53257,
+    "market_cap_usd": 45735268401,
     "market_cap_rank": 6,
-    "volume_24h": 684014338,
+    "volume_24h": 825274606,
     "circulating_supply": 63746614746.0,
     "total_supply": 99985531706.0,
     "ath_usd": 3.65,
     "twitter_followers": 0,
     "reddit_subscribers": 0,
-    "sentiment_votes_up": 68.63,
-    "sentiment_votes_down": 31.37,
+    "sentiment_votes_up": 71.7,
+    "sentiment_votes_down": 28.3,
     "source": "CoinGecko"
   },
   "xrpl_stats": {
     "tx_today": 0,
     "tx_7d_avg": 0,
-    "tps_24h_avg": 23.37,
-    "recent_tps": 23.37,
-    "recent_tx_count": 2103,
+    "tps_24h_avg": 85.3,
+    "recent_tps": 85.3,
+    "recent_tx_count": 7677,
     "recent_ledger_count": 24,
     "recent_window_sec": 90,
-    "ledger_seq": 109391375,
+    "ledger_seq": 109396207,
     "ledger_close_sec": 0.0,
     "load_factor": 1.0,
     "peers": 0,
-    "updated_at": "2027-01-01 19:39:41 KST",
+    "updated_at": "2027-01-02 01:03:22 KST",
     "status": "ok",
     "status_label": "최근 ledger 평균",
     "data_source": "xrpl_recent_ledgers"
@@ -46,120 +46,6 @@
     "updated_at": "뉴스 자동 파싱 대기",
     "data_source": "news_parse"
   },
-  "etf_news": [
-    {
-      "title": "솔라나(SOL) ETF, 연간 순유입 리플보다 3316만달러 앞서",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zMzZzcVA0SjlTWUsyOUk2QXNFSnNtZFhLSDM3VlF5TnBUZU82RHRGM1NOMHYtYWxVN2hVLTM2NG9kLWJmYzUtZEZocUlUZUQ3YVZmN1BuWW5Nak50cHdhctIBZkFVX3lxTE05c3RYNW45UTE4U2w2V1dURjRmTkg3R042VWdkTW1TOVZ2d2hjTHVRcXlReXp4Zjhjd0xwRF8tQWlDdHY3eGp1VmMzcHdLY1hUUlNfMmxLaFdMT3RXX0pGVWpVWm9Qdw?oc=5",
-      "date": "Fri, 01 Jan 2027 17:09:16 GMT",
-      "source": "토큰포스트",
-      "score": 5
-    },
-    {
-      "title": "리플 현물 ETF, 12월 31일 164만9200달러 순유출",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uZG9IejBCLWZMX2NDOGZUcTlXZDZJSkFCdHg4OWxTZDJBWDBhMVFsVTFmOG5GdFlGR0l3ZDhqZWpNNTJiU2JxcjVVdTJucTVoXzItQVdfOWhYS3hyeVc1bdIBZkFVX3lxTFAzTGl2bXIyQ19NYzBNbmsyd3BaVlVxUXNwc01pcWhHTGlYd3JwYnZsQVFxb1NPM1RxWW5ieF9Zd0NVZjJqZjdSVmd5Yml3VzRVLUFSem1pMnJDUGhyaTlkMkFMUFZYdw?oc=5",
-      "date": "Fri, 01 Jan 2027 13:52:30 GMT",
-      "source": "토큰포스트",
-      "score": 5
-    },
-    {
-      "title": "리플(XRP), 개인 유입 지표 -32%…ETF 순유출",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yQ1pMQ0cwT0ZKb1hZbEpDOURMVklEVFY4MEJOVEhJN2QtaHFZWTJqUkY0XzJ5NmlvVDV3VXRHU01BU3kxaUdyZ1B6MTJfR3F1SXk5SHlsTkVlbW0tVURRTdIBZkFVX3lxTE82SE5id2tCSmxoSlR1UHU3TUJvazduMFg0aGdmYnRWTUNLcThmdFZ4TnpOOUhzeGk2SnhxZGt2bGRKVzhSSmVOWnYwcm55b0N2RW9KNWE0MVk2TWZxRkd5WlpueWU3UQ?oc=5",
-      "date": "Fri, 01 Jan 2027 12:57:19 GMT",
-      "source": "토큰포스트",
-      "score": 5
-    },
-    {
-      "title": "리플 ETF, 하루 351만5400달러 순유입",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xaTdLUHVyd1djeWhZLXJ6MXZoTDVJXy0wS1REN09kYW5CeEF0QlREYVQ4dnhrblhtb3BxeXh1c3ZEX2ktQWw1RXlGSmZreS12enlIcWd2b0I2VjcwSnNicdIBZkFVX3lxTE5mWWRKZEZzS0o4WURlWDI1VzdYdXB2U3cwQk1uQTVKeDBMOXZ4N2lzek95MDVacE9IZElmUmRxU1V6RTlzQ1VkX0dpNW9kTVJYY1dNRjJwNXA3SGhoc1JCNXZMenFFUQ?oc=5",
-      "date": "Thu, 31 Dec 2026 13:32:15 GMT",
-      "source": "토큰포스트",
-      "score": 5
-    },
-    {
-      "title": "리플 ETF에 17억 6,000만 달러 몰렸는데…XRP 가격은 왜 59% 폭락했나",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMOGYzZ19IUldtSXE5NDEwX3AzMGdoZEpHTkNXaWxQNV94UFNYVFZtMVBNTWZWVnowNFVpVm9MQUxHbFRUZmoxMy1R?oc=5",
-      "date": "Wed, 30 Dec 2026 00:22:00 GMT",
-      "source": "코인리더스",
-      "score": 0
-    },
-    {
-      "title": "XRP(리플), -57%인데 ETF엔 돈 몰렸다...누적 순유입액 비트코인(BTC) 압도",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFByTkRWWlEwVkE3VlVERXBGMWJTSVZQeHhVMFI4RGllSFpybnFHMmVZOXhvanZWeEQyQk5OVC0zbHVCd2NsbHg3Q1hB?oc=5",
-      "date": "Wed, 30 Dec 2026 00:00:00 GMT",
-      "source": "코인리더스",
-      "score": 0
-    }
-  ],
-  "general_news": [
-    {
-      "title": "XRP 10억 개, 리플 아닌 외부 계정이 풀었다…7억 개 재잠금은 아직",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0T2lGTjRRb3hrVDYweVJqdzNQdzItaUd0MV9aM2RMalRWbllITEU5a3pfemN6Y0t0b3JObzdIUDhialpueGREaVZn?oc=5",
-      "date": "Fri, 01 Jan 2027 16:15:00 GMT",
-      "source": "코인리더스",
-      "score": 2
-    },
-    {
-      "title": "리플, 에스크로서 XRP 3억개 잠금 해제",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83b2Y2b0ZCZGRITE14aGJjTnlVYVlpdW51amRHZ184QVZRSDJzVzczRDRqWEdaQnhPa0g0Z29kXzhOUFhqeTMzMC0xOXJQbHJsQTZSZGoybW9YTF8zaVVpYtIBZkFVX3lxTE1NWWlCUms0UzBmaU1lNUVaN3RuZk9WbjFzaThFY0cyU1JENllWRnh6N3JYcDdBMUFhRnlPZUtBZnlEanQ1Zm02RzA3aHdWLV9PeGVPS1c5V1lUdXZKaTY5dDNkeHQ0Zw?oc=5",
-      "date": "Fri, 01 Jan 2027 13:23:17 GMT",
-      "source": "토큰포스트",
-      "score": 9
-    },
-    {
-      "title": "리플(XRP), 개인 유입 지표 -32%…ETF 순유출",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yQ1pMQ0cwT0ZKb1hZbEpDOURMVklEVFY4MEJOVEhJN2QtaHFZWTJqUkY0XzJ5NmlvVDV3VXRHU01BU3kxaUdyZ1B6MTJfR3F1SXk5SHlsTkVlbW0tVURRTdIBZkFVX3lxTE82SE5id2tCSmxoSlR1UHU3TUJvazduMFg0aGdmYnRWTUNLcThmdFZ4TnpOOUhzeGk2SnhxZGt2bGRKVzhSSmVOWnYwcm55b0N2RW9KNWE0MVk2TWZxRkd5WlpueWU3UQ?oc=5",
-      "date": "Fri, 01 Jan 2027 12:57:19 GMT",
-      "source": "토큰포스트",
-      "score": 10
-    },
-    {
-      "title": "리플(XRP), 원장 거래 하루 새 6.6% 감소…선물 지표 엇갈려",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxV1pDU0txTTluRGdudzFsWkU3OTVwcHo3QlExQ2ZDN1lhQnJXQkV2czRoa05QRWVZT3pyVk5CUGtJWDJiX1c4Zld4Y3lKbHg5NEdIUTl2SG1LeXR1OG5FUtIBZkFVX3lxTFBHa29iU2JidTAzbXNxeFpCeWVpLWJ0NkpyUzNJQm94SERKRU83LUZxY2ZTM0ZNd213eUU2djdROENiRFJsQWpRY2Y1RkRoU0lqdUFIV3YxTWNHaG1hd3BXYzlaQVFUZw?oc=5",
-      "date": "Fri, 01 Jan 2027 12:39:37 GMT",
-      "source": "토큰포스트",
-      "score": 9
-    },
-    {
-      "title": "리플의 XRP, 2년 연속 하락 끝낼까? 2027년 최고 21.50달러 전망",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LazNPY1FXUGFnQnRGakpGVVU5OHhtbUwxMVljdWZlVmZJTmJlbXhzMG5OZDdpQ2VjSXJOZXlmeFdySVVHY2JZVEVR?oc=5",
-      "date": "Fri, 01 Jan 2027 10:41:00 GMT",
-      "source": "코인리더스",
-      "score": 2
-    },
-    {
-      "title": "[시세] 리플(XRP) 3.57% 하락…0.7395달러 시험대",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtRFNaOU5ta2syekxoSWItbFJZRWpMT05uYnFxeXN4NllJdHdnSFM5LS13alpocUVwZ1I3LVlEUHJUNlQ0cUlPWG5R?oc=5",
-      "date": "Fri, 01 Jan 2027 06:08:07 GMT",
-      "source": "코인리더스",
-      "score": 2
-    },
-    {
-      "title": "리플, 美 신탁은행 명단에 올랐지만…XRP는 연준 계좌 신청 자체 불가",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nbEhlTFZOZzZDamR2V1ZsWEFacTBKZ1NQaVFTUnYwQlo4UkRSaXFCMjUxLWlHYldVUjc5NmhkdUsyeHZFX2g5ejU2blNWdWRIUlhkc0hHN0dObVBaaENDM2lRVnV5QVk?oc=5",
-      "date": "Thu, 31 Dec 2026 18:14:37 GMT",
-      "source": "제민일보",
-      "score": 3
-    },
-    {
-      "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jZEp5YmR5SEJkMkgweTNjelBPYVRDRWVTY1h0Smk1THRnUEtlc0RBRy1yeVNoZWlOd0dMMFlNYnRtN1dxeWhpSjBMSVJpaGJaTmRqZ2sweTE?oc=5",
-      "date": "Thu, 31 Dec 2026 17:26:53 GMT",
-      "source": "블록미디어",
-      "score": 4
-    },
-    {
-      "title": "[토큰포스트 브리핑] 친리플 변호사 \"SEC 소송, XRP에 악영향... 소송 무기로 사용\" 外",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwMHFBS3NwdW1JV0R5OUs4LVd3NzZPOGFXRUtsNUdQb2xXYnpMOTF3N2NRU1g4c1lOM3dZSnFOTERJWEVaR2RBSGJlNUZZcHlpZDM2SXI3Z2V5VVU0cUpjcw?oc=5",
-      "date": "Thu, 31 Dec 2026 15:54:23 GMT",
-      "source": "PANews",
-      "score": 3
-    },
-    {
-      "title": "리플 ETF에 17억 6,000만 달러 몰렸는데…XRP 가격은 왜 59% 폭락했나",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMOGYzZ19IUldtSXE5NDEwX3AzMGdoZEpHTkNXaWxQNV94UFNYVFZtMVBNTWZWVnowNFVpVm9MQUxHbFRUZmoxMy1R?oc=5",
-      "date": "Wed, 30 Dec 2026 00:22:00 GMT",
-      "source": "코인리더스",
-      "score": 3
-    }
-  ]
+  "etf_news": [],
+  "general_news": []
 }
